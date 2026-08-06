@@ -1,0 +1,182 @@
+[
+  {
+    "id": "act_01",
+    "type": "quote_received",
+    "title": "New quote on Utility Room Storage #21",
+    "description": "Forge & Finish Co. · $17,050",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "Forge & Finish Co.",
+    "rfqId": "rfq_1021"
+  },
+  {
+    "id": "act_02",
+    "type": "quote_received",
+    "title": "New quote on Scandi Pantry Fit-out",
+    "description": "Forge & Finish Co. · $30,700",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "Forge & Finish Co.",
+    "rfqId": "rfq_1093"
+  },
+  {
+    "id": "act_03",
+    "type": "quote_received",
+    "title": "New quote on Scandi Pantry Fit-out",
+    "description": "Pacific Veneer Works · $8,950",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "Pacific Veneer Works",
+    "rfqId": "rfq_1050"
+  },
+  {
+    "id": "act_04",
+    "type": "quote_received",
+    "title": "New quote on Scandi Pantry Fit-out",
+    "description": "Harbor Cabinet Co. · $7,900",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "Harbor Cabinet Co.",
+    "rfqId": "rfq_1050"
+  },
+  {
+    "id": "act_05",
+    "type": "quote_received",
+    "title": "New quote on Dressing Room Cabinets",
+    "description": "East Bay Built-ins · $32,500",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "East Bay Built-ins",
+    "rfqId": "rfq_1011"
+  },
+  {
+    "id": "act_06",
+    "type": "quote_received",
+    "title": "New quote on Utility Room Storage #21",
+    "description": "Forge & Finish Co. · $21,950",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "Forge & Finish Co.",
+    "rfqId": "rfq_1021"
+  },
+  {
+    "id": "act_07",
+    "type": "quote_received",
+    "title": "New quote on Dressing Room Cabinets",
+    "description": "Golden Gate Cabinets · $53,500",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "Golden Gate Cabinets",
+    "rfqId": "rfq_1011"
+  },
+  {
+    "id": "act_08",
+    "type": "quote_received",
+    "title": "New quote on Dressing Room Cabinets",
+    "description": "Forge & Finish Co. · $34,850",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "Forge & Finish Co.",
+    "rfqId": "rfq_1011"
+  },
+  {
+    "id": "act_09",
+    "type": "quote_received",
+    "title": "New quote on Utility Room Storage #21",
+    "description": "Valley Veneer Lab · $14,850",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "Valley Veneer Lab",
+    "rfqId": "rfq_1021"
+  },
+  {
+    "id": "act_10",
+    "type": "quote_received",
+    "title": "New quote on Media + Office Wall",
+    "description": "Cedar & Stone · $28,750",
+    "timestamp": "2026-08-06T00:00:00.000Z",
+    "actor": "Cedar & Stone",
+    "rfqId": "rfq_1054"
+  },
+  {
+    "id": "act_11",
+    "type": "quote_received",
+    "title": "New quote on Pull-out Pantry System",
+    "description": "Golden Gate Cabinets · $21,650",
+    "timestamp": "2026-08-03T05:42:36.190Z",
+    "actor": "Golden Gate Cabinets",
+    "rfqId": "rfq_1074"
+  },
+  {
+    "id": "act_12",
+    "type": "quote_received",
+    "title": "New quote on Pull-out Pantry System",
+    "description": "Hillside Cabinetry · $31,000",
+    "timestamp": "2026-08-01T05:42:36.190Z",
+    "actor": "Hillside Cabinetry",
+    "rfqId": "rfq_1074"
+  },
+  {
+    "id": "act_13",
+    "type": "quote_received",
+    "title": "New quote on Media + Office Wall",
+    "description": "Cedar & Stone · $28,900",
+    "timestamp": "2026-07-31T10:19:01.743Z",
+    "actor": "Cedar & Stone",
+    "rfqId": "rfq_1054"
+  },
+  {
+    "id": "act_14",
+    "type": "quote_received",
+    "title": "New quote on Pull-out Pantry System",
+    "description": "Redwood Cabinet Works · $26,000",
+    "timestamp": "2026-07-21T05:42:36.190Z",
+    "actor": "Redwood Cabinet Works",
+    "rfqId": "rfq_1074"
+  },
+  {
+    "id": "act_15",
+    "type": "quote_received",
+    "title": "New quote on Desk Wall Cabinetry",
+    "description": "East Bay Built-ins · $39,300",
+    "timestamp": "2026-07-06T19:55:46.054Z",
+    "actor": "East Bay Built-ins",
+    "rfqId": "rfq_1001"
+  },
+  {
+    "id": "act_16",
+    "type": "quote_received",
+    "title": "New quote on Floor-to-Ceiling Wardrobe",
+    "description": "Forge & Finish Co. · $37,950",
+    "timestamp": "2026-07-04T12:16:31.517Z",
+    "actor": "Forge & Finish Co.",
+    "rfqId": "rfq_1055"
+  },
+  {
+    "id": "act_17",
+    "type": "quote_received",
+    "title": "New quote on Feature Wall Cabinets",
+    "description": "Pacific Veneer Works · $47,250",
+    "timestamp": "2026-07-04T02:18:14.633Z",
+    "actor": "Pacific Veneer Works",
+    "rfqId": "rfq_1064"
+  },
+  {
+    "id": "act_18",
+    "type": "quote_received",
+    "title": "New quote on Galley Kitchen Refresh #56",
+    "description": "Summit Cabinet Atelier · $23,600",
+    "timestamp": "2026-07-03T22:28:10.706Z",
+    "actor": "Summit Cabinet Atelier",
+    "rfqId": "rfq_1056"
+  },
+  {
+    "id": "act_19",
+    "type": "quote_accepted",
+    "title": "Quote awarded · Home Office Built-ins",
+    "description": "Hillside Cabinetry · $12,850",
+    "timestamp": "2026-07-03T06:31:57.793Z",
+    "actor": "Hillside Cabinetry",
+    "rfqId": "rfq_1012"
+  },
+  {
+    "id": "act_20",
+    "type": "quote_received",
+    "title": "New quote on Desk Wall Cabinetry",
+    "description": "Northwood Millworks · $47,650",
+    "timestamp": "2026-07-01T19:55:46.054Z",
+    "actor": "Northwood Millworks",
+    "rfqId": "rfq_1001"
+  }
+]

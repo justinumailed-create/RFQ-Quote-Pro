@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Atelier — Custom Cabinet RFQ
 
-## Getting Started
+Premium frontend prototype for an RFQ platform connecting homeowners, designers, and millwork shops.
 
-First, run the development server:
+## Stack
+
+- Next.js 15 (App Router)
+- React 19 + TypeScript
+- Tailwind CSS v4
+- shadcn/ui
+- Framer Motion
+- Lucide Icons
+
+**No backend** — all data is mocked from local JSON in `src/data/`.
+
+## Pages
+
+| Route | Description |
+|-------|-------------|
+| `/` | Landing page |
+| `/request-quote` | Multi-step RFQ wizard |
+| `/dashboard` | Customer dashboard |
+| `/dashboard/projects` | Customer projects |
+| `/dashboard/quotes` | Customer quotes |
+| `/vendor` | Vendor dashboard |
+| `/vendor/opportunities` | Matched RFQs |
+| `/vendor/quotes` | Vendor submissions |
+| `/admin` | Admin platform overview |
+| `/admin/rfqs` | All RFQs |
+| `/admin/vendors` | Vendor management |
+| `/admin/customers` | Customer directory |
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Mock data
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Unified dataset in `src/data/` (regenerate anytime):
 
-## Learn More
+```bash
+npm run generate:mock
+```
 
-To learn more about Next.js, take a look at the following resources:
+| Entity | Count |
+|--------|------:|
+| Vendors | 25 |
+| Homeowners | 20 |
+| RFQs | 100 |
+| Quotes | 200 |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Avatars use [DiceBear](https://dicebear.com) placeholders. Inspiration images use Picsum. Customer, vendor, admin, and compare views all derive from this same JSON.

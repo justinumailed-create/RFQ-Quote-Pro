@@ -1,0 +1,4802 @@
+[
+  {
+    "id": "q_2001",
+    "rfqId": "rfq_1010",
+    "vendorId": "vend_10",
+    "status": "declined",
+    "amount": 23300,
+    "leadTimeWeeks": 7,
+    "warranty": "10-year limited",
+    "validUntil": "2026-07-03",
+    "submittedAt": "2026-06-12T13:23:01.568Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18174
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5126
+      }
+    ]
+  },
+  {
+    "id": "q_2002",
+    "rfqId": "rfq_1026",
+    "vendorId": "vend_11",
+    "status": "accepted",
+    "amount": 30100,
+    "leadTimeWeeks": 7,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-03-05",
+    "submittedAt": "2026-02-12T05:52:18.473Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 23478
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6622
+      }
+    ]
+  },
+  {
+    "id": "q_2003",
+    "rfqId": "rfq_1006",
+    "vendorId": "vend_08",
+    "status": "submitted",
+    "amount": 22450,
+    "leadTimeWeeks": 10,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-03-25",
+    "submittedAt": "2026-03-04T00:23:10.595Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17511
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4939
+      }
+    ]
+  },
+  {
+    "id": "q_2004",
+    "rfqId": "rfq_1026",
+    "vendorId": "vend_13",
+    "status": "expired",
+    "amount": 34400,
+    "leadTimeWeeks": 6,
+    "warranty": "3-year limited",
+    "validUntil": "2026-03-15",
+    "submittedAt": "2026-02-22T05:52:18.473Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 26832
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7568
+      }
+    ]
+  },
+  {
+    "id": "q_2005",
+    "rfqId": "rfq_1001",
+    "vendorId": "vend_09",
+    "status": "submitted",
+    "amount": 47650,
+    "leadTimeWeeks": 11,
+    "warranty": "3-year limited",
+    "validUntil": "2026-07-17",
+    "submittedAt": "2026-06-26T19:55:46.054Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 37167
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 10483
+      }
+    ]
+  },
+  {
+    "id": "q_2006",
+    "rfqId": "rfq_1005",
+    "vendorId": "vend_04",
+    "status": "pending",
+    "amount": 37850,
+    "leadTimeWeeks": 8,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-03-09",
+    "submittedAt": "2026-02-16T15:10:43.135Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29523
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8327
+      }
+    ]
+  },
+  {
+    "id": "q_2007",
+    "rfqId": "rfq_1033",
+    "vendorId": "vend_13",
+    "status": "submitted",
+    "amount": 11900,
+    "leadTimeWeeks": 6,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-05-18",
+    "submittedAt": "2026-04-27T03:45:15.409Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 9282
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2618
+      }
+    ]
+  },
+  {
+    "id": "q_2008",
+    "rfqId": "rfq_1076",
+    "vendorId": "vend_01",
+    "status": "submitted",
+    "amount": 41250,
+    "leadTimeWeeks": 4,
+    "warranty": "7-year structural",
+    "validUntil": "2026-07-11",
+    "submittedAt": "2026-06-20T16:06:19.418Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 32175
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9075
+      }
+    ]
+  },
+  {
+    "id": "q_2009",
+    "rfqId": "rfq_1067",
+    "vendorId": "vend_04",
+    "status": "pending",
+    "amount": 22400,
+    "leadTimeWeeks": 5,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-04-21",
+    "submittedAt": "2026-03-31T02:56:13.576Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17472
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4928
+      }
+    ]
+  },
+  {
+    "id": "q_2010",
+    "rfqId": "rfq_1022",
+    "vendorId": "vend_11",
+    "status": "submitted",
+    "amount": 34350,
+    "leadTimeWeeks": 9,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-06-22",
+    "submittedAt": "2026-06-01T10:46:19.428Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 26793
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7557
+      }
+    ]
+  },
+  {
+    "id": "q_2011",
+    "rfqId": "rfq_1043",
+    "vendorId": "vend_07",
+    "status": "pending",
+    "amount": 11400,
+    "leadTimeWeeks": 9,
+    "warranty": "7-year structural",
+    "validUntil": "2026-03-17",
+    "submittedAt": "2026-02-24T12:03:04.222Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 8892
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2508
+      }
+    ]
+  },
+  {
+    "id": "q_2012",
+    "rfqId": "rfq_1087",
+    "vendorId": "vend_01",
+    "status": "submitted",
+    "amount": 22500,
+    "leadTimeWeeks": 7,
+    "warranty": "7-year structural",
+    "validUntil": "2026-01-22",
+    "submittedAt": "2026-01-01T12:40:56.393Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17550
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4950
+      }
+    ]
+  },
+  {
+    "id": "q_2013",
+    "rfqId": "rfq_1070",
+    "vendorId": "vend_09",
+    "status": "submitted",
+    "amount": 34750,
+    "leadTimeWeeks": 5,
+    "warranty": "7-year structural",
+    "validUntil": "2026-05-23",
+    "submittedAt": "2026-05-02T16:03:20.026Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 27105
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7645
+      }
+    ]
+  },
+  {
+    "id": "q_2014",
+    "rfqId": "rfq_1043",
+    "vendorId": "vend_06",
+    "status": "submitted",
+    "amount": 9250,
+    "leadTimeWeeks": 5,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-03-12",
+    "submittedAt": "2026-02-19T12:03:04.222Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 7215
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2035
+      }
+    ]
+  },
+  {
+    "id": "q_2015",
+    "rfqId": "rfq_1074",
+    "vendorId": "vend_12",
+    "status": "expired",
+    "amount": 21650,
+    "leadTimeWeeks": 9,
+    "warranty": "3-year limited",
+    "validUntil": "2026-08-24",
+    "submittedAt": "2026-08-03T05:42:36.190Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 16887
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4763
+      }
+    ]
+  },
+  {
+    "id": "q_2016",
+    "rfqId": "rfq_1065",
+    "vendorId": "vend_13",
+    "status": "expired",
+    "amount": 29450,
+    "leadTimeWeeks": 12,
+    "warranty": "1-year limited",
+    "validUntil": "2026-06-21",
+    "submittedAt": "2026-05-31T09:25:02.794Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22971
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6479
+      }
+    ]
+  },
+  {
+    "id": "q_2017",
+    "rfqId": "rfq_1052",
+    "vendorId": "vend_08",
+    "status": "accepted",
+    "amount": 30500,
+    "leadTimeWeeks": 4,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-06-01",
+    "submittedAt": "2026-05-11T21:01:32.529Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 23790
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6710
+      }
+    ]
+  },
+  {
+    "id": "q_2018",
+    "rfqId": "rfq_1001",
+    "vendorId": "vend_01",
+    "status": "submitted",
+    "amount": 47650,
+    "leadTimeWeeks": 5,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-07-22",
+    "submittedAt": "2026-07-01T19:55:46.054Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 37167
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 10483
+      }
+    ]
+  },
+  {
+    "id": "q_2019",
+    "rfqId": "rfq_1094",
+    "vendorId": "vend_09",
+    "status": "submitted",
+    "amount": 22800,
+    "leadTimeWeeks": 4,
+    "warranty": "1-year limited",
+    "validUntil": "2026-02-17",
+    "submittedAt": "2026-01-27T17:22:10.775Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17784
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5016
+      }
+    ]
+  },
+  {
+    "id": "q_2020",
+    "rfqId": "rfq_1052",
+    "vendorId": "vend_09",
+    "status": "submitted",
+    "amount": 28300,
+    "leadTimeWeeks": 7,
+    "warranty": "3-year limited",
+    "validUntil": "2026-05-31",
+    "submittedAt": "2026-05-10T21:01:32.529Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22074
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6226
+      }
+    ]
+  },
+  {
+    "id": "q_2021",
+    "rfqId": "rfq_1073",
+    "vendorId": "vend_09",
+    "status": "expired",
+    "amount": 23650,
+    "leadTimeWeeks": 4,
+    "warranty": "7-year structural",
+    "validUntil": "2026-01-08",
+    "submittedAt": "2025-12-18T13:17:01.160Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18447
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5203
+      }
+    ]
+  },
+  {
+    "id": "q_2022",
+    "rfqId": "rfq_1086",
+    "vendorId": "vend_03",
+    "status": "submitted",
+    "amount": 16450,
+    "leadTimeWeeks": 9,
+    "warranty": "7-year structural",
+    "validUntil": "2026-04-06",
+    "submittedAt": "2026-03-16T18:34:55.346Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 12831
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3619
+      }
+    ]
+  },
+  {
+    "id": "q_2023",
+    "rfqId": "rfq_1073",
+    "vendorId": "vend_12",
+    "status": "expired",
+    "amount": 14650,
+    "leadTimeWeeks": 4,
+    "warranty": "3-year limited",
+    "validUntil": "2026-01-11",
+    "submittedAt": "2025-12-21T13:17:01.160Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 11427
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3223
+      }
+    ]
+  },
+  {
+    "id": "q_2024",
+    "rfqId": "rfq_1005",
+    "vendorId": "vend_19",
+    "status": "submitted",
+    "amount": 31450,
+    "leadTimeWeeks": 8,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-03-05",
+    "submittedAt": "2026-02-12T15:10:43.135Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24531
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6919
+      }
+    ]
+  },
+  {
+    "id": "q_2025",
+    "rfqId": "rfq_1032",
+    "vendorId": "vend_21",
+    "status": "submitted",
+    "amount": 38300,
+    "leadTimeWeeks": 10,
+    "warranty": "3-year limited",
+    "validUntil": "2026-06-04",
+    "submittedAt": "2026-05-14T22:12:56.487Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29874
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8426
+      }
+    ]
+  },
+  {
+    "id": "q_2026",
+    "rfqId": "rfq_1019",
+    "vendorId": "vend_21",
+    "status": "submitted",
+    "amount": 33300,
+    "leadTimeWeeks": 9,
+    "warranty": "10-year limited",
+    "validUntil": "2026-01-27",
+    "submittedAt": "2026-01-06T18:44:03.573Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 25974
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7326
+      }
+    ]
+  },
+  {
+    "id": "q_2027",
+    "rfqId": "rfq_1074",
+    "vendorId": "vend_10",
+    "status": "submitted",
+    "amount": 31000,
+    "leadTimeWeeks": 7,
+    "warranty": "10-year limited",
+    "validUntil": "2026-08-22",
+    "submittedAt": "2026-08-01T05:42:36.190Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24180
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6820
+      }
+    ]
+  },
+  {
+    "id": "q_2028",
+    "rfqId": "rfq_1056",
+    "vendorId": "vend_18",
+    "status": "declined",
+    "amount": 23600,
+    "leadTimeWeeks": 11,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-07-24",
+    "submittedAt": "2026-07-03T22:28:10.706Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18408
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5192
+      }
+    ]
+  },
+  {
+    "id": "q_2029",
+    "rfqId": "rfq_1076",
+    "vendorId": "vend_10",
+    "status": "pending",
+    "amount": 40500,
+    "leadTimeWeeks": 5,
+    "warranty": "7-year structural",
+    "validUntil": "2026-07-19",
+    "submittedAt": "2026-06-28T16:06:19.418Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 31590
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8910
+      }
+    ]
+  },
+  {
+    "id": "q_2030",
+    "rfqId": "rfq_1064",
+    "vendorId": "vend_18",
+    "status": "submitted",
+    "amount": 47800,
+    "leadTimeWeeks": 4,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-07-18",
+    "submittedAt": "2026-06-27T02:18:14.633Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 37284
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 10516
+      }
+    ]
+  },
+  {
+    "id": "q_2031",
+    "rfqId": "rfq_1041",
+    "vendorId": "vend_03",
+    "status": "accepted",
+    "amount": 32450,
+    "leadTimeWeeks": 11,
+    "warranty": "1-year limited",
+    "validUntil": "2026-07-15",
+    "submittedAt": "2026-06-24T02:17:14.686Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 25311
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7139
+      }
+    ]
+  },
+  {
+    "id": "q_2032",
+    "rfqId": "rfq_1075",
+    "vendorId": "vend_25",
+    "status": "submitted",
+    "amount": 10450,
+    "leadTimeWeeks": 5,
+    "warranty": "7-year structural",
+    "validUntil": "2026-07-15",
+    "submittedAt": "2026-06-24T11:50:25.374Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 8151
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2299
+      }
+    ]
+  },
+  {
+    "id": "q_2033",
+    "rfqId": "rfq_1073",
+    "vendorId": "vend_14",
+    "status": "accepted",
+    "amount": 23300,
+    "leadTimeWeeks": 12,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-01-12",
+    "submittedAt": "2025-12-22T13:17:01.160Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18174
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5126
+      }
+    ]
+  },
+  {
+    "id": "q_2034",
+    "rfqId": "rfq_1024",
+    "vendorId": "vend_03",
+    "status": "submitted",
+    "amount": 20050,
+    "leadTimeWeeks": 12,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-07-02",
+    "submittedAt": "2026-06-11T07:32:13.069Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 15639
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4411
+      }
+    ]
+  },
+  {
+    "id": "q_2035",
+    "rfqId": "rfq_1044",
+    "vendorId": "vend_17",
+    "status": "declined",
+    "amount": 37300,
+    "leadTimeWeeks": 12,
+    "warranty": "7-year structural",
+    "validUntil": "2026-03-01",
+    "submittedAt": "2026-02-08T13:32:44.170Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29094
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8206
+      }
+    ]
+  },
+  {
+    "id": "q_2036",
+    "rfqId": "rfq_1055",
+    "vendorId": "vend_19",
+    "status": "submitted",
+    "amount": 37300,
+    "leadTimeWeeks": 8,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-07-22",
+    "submittedAt": "2026-07-01T12:16:31.517Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29094
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8206
+      }
+    ]
+  },
+  {
+    "id": "q_2037",
+    "rfqId": "rfq_1048",
+    "vendorId": "vend_06",
+    "status": "submitted",
+    "amount": 21950,
+    "leadTimeWeeks": 9,
+    "warranty": "7-year structural",
+    "validUntil": "2026-04-11",
+    "submittedAt": "2026-03-21T07:01:31.650Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17121
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4829
+      }
+    ]
+  },
+  {
+    "id": "q_2038",
+    "rfqId": "rfq_1072",
+    "vendorId": "vend_05",
+    "status": "pending",
+    "amount": 38550,
+    "leadTimeWeeks": 6,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-02-15",
+    "submittedAt": "2026-01-25T20:58:48.322Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 30069
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8481
+      }
+    ]
+  },
+  {
+    "id": "q_2039",
+    "rfqId": "rfq_1051",
+    "vendorId": "vend_04",
+    "status": "submitted",
+    "amount": 57550,
+    "leadTimeWeeks": 4,
+    "warranty": "10-year limited",
+    "validUntil": "2026-03-30",
+    "submittedAt": "2026-03-09T03:53:25.240Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 44889
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 12661
+      }
+    ]
+  },
+  {
+    "id": "q_2040",
+    "rfqId": "rfq_1056",
+    "vendorId": "vend_04",
+    "status": "accepted",
+    "amount": 27400,
+    "leadTimeWeeks": 8,
+    "warranty": "7-year structural",
+    "validUntil": "2026-07-17",
+    "submittedAt": "2026-06-26T22:28:10.706Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 21372
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6028
+      }
+    ]
+  },
+  {
+    "id": "q_2041",
+    "rfqId": "rfq_1003",
+    "vendorId": "vend_15",
+    "status": "submitted",
+    "amount": 25950,
+    "leadTimeWeeks": 9,
+    "warranty": "7-year structural",
+    "validUntil": "2025-12-10",
+    "submittedAt": "2025-11-19T03:47:45.497Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 20241
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5709
+      }
+    ]
+  },
+  {
+    "id": "q_2042",
+    "rfqId": "rfq_1015",
+    "vendorId": "vend_09",
+    "status": "submitted",
+    "amount": 42850,
+    "leadTimeWeeks": 12,
+    "warranty": "1-year limited",
+    "validUntil": "2026-03-28",
+    "submittedAt": "2026-03-07T00:09:38.230Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 33423
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9427
+      }
+    ]
+  },
+  {
+    "id": "q_2043",
+    "rfqId": "rfq_1027",
+    "vendorId": "vend_12",
+    "status": "submitted",
+    "amount": 17450,
+    "leadTimeWeeks": 11,
+    "warranty": "3-year limited",
+    "validUntil": "2026-06-23",
+    "submittedAt": "2026-06-02T22:01:38.820Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 13611
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3839
+      }
+    ]
+  },
+  {
+    "id": "q_2044",
+    "rfqId": "rfq_1065",
+    "vendorId": "vend_24",
+    "status": "accepted",
+    "amount": 30800,
+    "leadTimeWeeks": 4,
+    "warranty": "3-year limited",
+    "validUntil": "2026-06-23",
+    "submittedAt": "2026-06-02T09:25:02.794Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24024
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6776
+      }
+    ]
+  },
+  {
+    "id": "q_2045",
+    "rfqId": "rfq_1092",
+    "vendorId": "vend_08",
+    "status": "declined",
+    "amount": 39350,
+    "leadTimeWeeks": 11,
+    "warranty": "3-year limited",
+    "validUntil": "2026-06-27",
+    "submittedAt": "2026-06-06T22:30:28.097Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 30693
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8657
+      }
+    ]
+  },
+  {
+    "id": "q_2046",
+    "rfqId": "rfq_1053",
+    "vendorId": "vend_21",
+    "status": "submitted",
+    "amount": 18500,
+    "leadTimeWeeks": 9,
+    "warranty": "1-year limited",
+    "validUntil": "2026-01-22",
+    "submittedAt": "2026-01-01T02:02:46.996Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 14430
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4070
+      }
+    ]
+  },
+  {
+    "id": "q_2047",
+    "rfqId": "rfq_1021",
+    "vendorId": "vend_25",
+    "status": "declined",
+    "amount": 17050,
+    "leadTimeWeeks": 9,
+    "warranty": "3-year limited",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 13299
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3751
+      }
+    ]
+  },
+  {
+    "id": "q_2048",
+    "rfqId": "rfq_1041",
+    "vendorId": "vend_06",
+    "status": "expired",
+    "amount": 32450,
+    "leadTimeWeeks": 8,
+    "warranty": "10-year limited",
+    "validUntil": "2026-07-20",
+    "submittedAt": "2026-06-29T02:17:14.686Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 25311
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7139
+      }
+    ]
+  },
+  {
+    "id": "q_2049",
+    "rfqId": "rfq_1044",
+    "vendorId": "vend_01",
+    "status": "declined",
+    "amount": 32600,
+    "leadTimeWeeks": 12,
+    "warranty": "1-year limited",
+    "validUntil": "2026-02-26",
+    "submittedAt": "2026-02-05T13:32:44.170Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 25428
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7172
+      }
+    ]
+  },
+  {
+    "id": "q_2050",
+    "rfqId": "rfq_1029",
+    "vendorId": "vend_18",
+    "status": "expired",
+    "amount": 54300,
+    "leadTimeWeeks": 11,
+    "warranty": "7-year structural",
+    "validUntil": "2026-05-03",
+    "submittedAt": "2026-04-12T12:10:49.641Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 42354
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 11946
+      }
+    ]
+  },
+  {
+    "id": "q_2051",
+    "rfqId": "rfq_1002",
+    "vendorId": "vend_16",
+    "status": "submitted",
+    "amount": 39300,
+    "leadTimeWeeks": 9,
+    "warranty": "1-year limited",
+    "validUntil": "2026-04-02",
+    "submittedAt": "2026-03-12T01:28:26.213Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 30654
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8646
+      }
+    ]
+  },
+  {
+    "id": "q_2052",
+    "rfqId": "rfq_1069",
+    "vendorId": "vend_12",
+    "status": "expired",
+    "amount": 23950,
+    "leadTimeWeeks": 4,
+    "warranty": "1-year limited",
+    "validUntil": "2026-02-15",
+    "submittedAt": "2026-01-25T08:59:28.146Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18681
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5269
+      }
+    ]
+  },
+  {
+    "id": "q_2053",
+    "rfqId": "rfq_1074",
+    "vendorId": "vend_08",
+    "status": "submitted",
+    "amount": 26000,
+    "leadTimeWeeks": 10,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-08-11",
+    "submittedAt": "2026-07-21T05:42:36.190Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 20280
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5720
+      }
+    ]
+  },
+  {
+    "id": "q_2054",
+    "rfqId": "rfq_1033",
+    "vendorId": "vend_11",
+    "status": "pending",
+    "amount": 14150,
+    "leadTimeWeeks": 11,
+    "warranty": "1-year limited",
+    "validUntil": "2026-05-26",
+    "submittedAt": "2026-05-05T03:45:15.409Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 11037
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3113
+      }
+    ]
+  },
+  {
+    "id": "q_2055",
+    "rfqId": "rfq_1027",
+    "vendorId": "vend_22",
+    "status": "pending",
+    "amount": 28400,
+    "leadTimeWeeks": 6,
+    "warranty": "10-year limited",
+    "validUntil": "2026-06-22",
+    "submittedAt": "2026-06-01T22:01:38.820Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22152
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6248
+      }
+    ]
+  },
+  {
+    "id": "q_2056",
+    "rfqId": "rfq_1090",
+    "vendorId": "vend_01",
+    "status": "submitted",
+    "amount": 7600,
+    "leadTimeWeeks": 10,
+    "warranty": "3-year limited",
+    "validUntil": "2026-01-10",
+    "submittedAt": "2025-12-20T12:25:08.261Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 5928
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 1672
+      }
+    ]
+  },
+  {
+    "id": "q_2057",
+    "rfqId": "rfq_1052",
+    "vendorId": "vend_14",
+    "status": "declined",
+    "amount": 33550,
+    "leadTimeWeeks": 7,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-06-01",
+    "submittedAt": "2026-05-11T21:01:32.529Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 26169
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7381
+      }
+    ]
+  },
+  {
+    "id": "q_2058",
+    "rfqId": "rfq_1052",
+    "vendorId": "vend_24",
+    "status": "submitted",
+    "amount": 27350,
+    "leadTimeWeeks": 11,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-06-01",
+    "submittedAt": "2026-05-11T21:01:32.529Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 21333
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6017
+      }
+    ]
+  },
+  {
+    "id": "q_2059",
+    "rfqId": "rfq_1085",
+    "vendorId": "vend_15",
+    "status": "declined",
+    "amount": 39400,
+    "leadTimeWeeks": 6,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-01-16",
+    "submittedAt": "2025-12-26T10:23:37.542Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 30732
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8668
+      }
+    ]
+  },
+  {
+    "id": "q_2060",
+    "rfqId": "rfq_1099",
+    "vendorId": "vend_13",
+    "status": "pending",
+    "amount": 33850,
+    "leadTimeWeeks": 9,
+    "warranty": "7-year structural",
+    "validUntil": "2026-06-29",
+    "submittedAt": "2026-06-08T22:52:19.251Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 26403
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7447
+      }
+    ]
+  },
+  {
+    "id": "q_2061",
+    "rfqId": "rfq_1100",
+    "vendorId": "vend_11",
+    "status": "pending",
+    "amount": 26750,
+    "leadTimeWeeks": 7,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-05-19",
+    "submittedAt": "2026-04-28T08:18:15.181Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 20865
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5885
+      }
+    ]
+  },
+  {
+    "id": "q_2062",
+    "rfqId": "rfq_1093",
+    "vendorId": "vend_25",
+    "status": "submitted",
+    "amount": 30700,
+    "leadTimeWeeks": 9,
+    "warranty": "10-year limited",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 23946
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6754
+      }
+    ]
+  },
+  {
+    "id": "q_2063",
+    "rfqId": "rfq_1070",
+    "vendorId": "vend_18",
+    "status": "pending",
+    "amount": 36600,
+    "leadTimeWeeks": 6,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-05-11",
+    "submittedAt": "2026-04-20T16:03:20.026Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 28548
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8052
+      }
+    ]
+  },
+  {
+    "id": "q_2064",
+    "rfqId": "rfq_1086",
+    "vendorId": "vend_24",
+    "status": "pending",
+    "amount": 19400,
+    "leadTimeWeeks": 11,
+    "warranty": "1-year limited",
+    "validUntil": "2026-04-13",
+    "submittedAt": "2026-03-23T18:34:55.346Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 15132
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4268
+      }
+    ]
+  },
+  {
+    "id": "q_2065",
+    "rfqId": "rfq_1076",
+    "vendorId": "vend_04",
+    "status": "submitted",
+    "amount": 58900,
+    "leadTimeWeeks": 10,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-07-15",
+    "submittedAt": "2026-06-24T16:06:19.418Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 45942
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 12958
+      }
+    ]
+  },
+  {
+    "id": "q_2066",
+    "rfqId": "rfq_1020",
+    "vendorId": "vend_21",
+    "status": "accepted",
+    "amount": 25650,
+    "leadTimeWeeks": 4,
+    "warranty": "1-year limited",
+    "validUntil": "2026-01-23",
+    "submittedAt": "2026-01-02T02:03:30.720Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 20007
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5643
+      }
+    ]
+  },
+  {
+    "id": "q_2067",
+    "rfqId": "rfq_1027",
+    "vendorId": "vend_25",
+    "status": "submitted",
+    "amount": 23150,
+    "leadTimeWeeks": 8,
+    "warranty": "1-year limited",
+    "validUntil": "2026-06-19",
+    "submittedAt": "2026-05-29T22:01:38.820Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18057
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5093
+      }
+    ]
+  },
+  {
+    "id": "q_2068",
+    "rfqId": "rfq_1094",
+    "vendorId": "vend_11",
+    "status": "submitted",
+    "amount": 20150,
+    "leadTimeWeeks": 7,
+    "warranty": "10-year limited",
+    "validUntil": "2026-02-06",
+    "submittedAt": "2026-01-16T17:22:10.775Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 15717
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4433
+      }
+    ]
+  },
+  {
+    "id": "q_2069",
+    "rfqId": "rfq_1024",
+    "vendorId": "vend_10",
+    "status": "submitted",
+    "amount": 20500,
+    "leadTimeWeeks": 5,
+    "warranty": "10-year limited",
+    "validUntil": "2026-07-04",
+    "submittedAt": "2026-06-13T07:32:13.069Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 15990
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4510
+      }
+    ]
+  },
+  {
+    "id": "q_2070",
+    "rfqId": "rfq_1029",
+    "vendorId": "vend_09",
+    "status": "accepted",
+    "amount": 66150,
+    "leadTimeWeeks": 11,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-04-27",
+    "submittedAt": "2026-04-06T12:10:49.641Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 51597
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 14553
+      }
+    ]
+  },
+  {
+    "id": "q_2071",
+    "rfqId": "rfq_1009",
+    "vendorId": "vend_17",
+    "status": "accepted",
+    "amount": 7700,
+    "leadTimeWeeks": 4,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-01-04",
+    "submittedAt": "2025-12-14T04:19:22.328Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 6006
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 1694
+      }
+    ]
+  },
+  {
+    "id": "q_2072",
+    "rfqId": "rfq_1031",
+    "vendorId": "vend_19",
+    "status": "declined",
+    "amount": 40950,
+    "leadTimeWeeks": 10,
+    "warranty": "3-year limited",
+    "validUntil": "2026-06-13",
+    "submittedAt": "2026-05-23T14:13:26.884Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 31941
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9009
+      }
+    ]
+  },
+  {
+    "id": "q_2073",
+    "rfqId": "rfq_1092",
+    "vendorId": "vend_24",
+    "status": "declined",
+    "amount": 38250,
+    "leadTimeWeeks": 5,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-06-29",
+    "submittedAt": "2026-06-08T22:30:28.097Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29835
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8415
+      }
+    ]
+  },
+  {
+    "id": "q_2074",
+    "rfqId": "rfq_1050",
+    "vendorId": "vend_06",
+    "status": "submitted",
+    "amount": 8950,
+    "leadTimeWeeks": 12,
+    "warranty": "7-year structural",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 6981
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 1969
+      }
+    ]
+  },
+  {
+    "id": "q_2075",
+    "rfqId": "rfq_1082",
+    "vendorId": "vend_19",
+    "status": "submitted",
+    "amount": 36550,
+    "leadTimeWeeks": 6,
+    "warranty": "10-year limited",
+    "validUntil": "2026-05-05",
+    "submittedAt": "2026-04-14T10:00:58.223Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 28509
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8041
+      }
+    ]
+  },
+  {
+    "id": "q_2076",
+    "rfqId": "rfq_1086",
+    "vendorId": "vend_01",
+    "status": "pending",
+    "amount": 18650,
+    "leadTimeWeeks": 10,
+    "warranty": "10-year limited",
+    "validUntil": "2026-04-07",
+    "submittedAt": "2026-03-17T18:34:55.346Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 14547
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4103
+      }
+    ]
+  },
+  {
+    "id": "q_2077",
+    "rfqId": "rfq_1003",
+    "vendorId": "vend_20",
+    "status": "submitted",
+    "amount": 21050,
+    "leadTimeWeeks": 8,
+    "warranty": "10-year limited",
+    "validUntil": "2025-12-04",
+    "submittedAt": "2025-11-13T03:47:45.497Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 16419
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4631
+      }
+    ]
+  },
+  {
+    "id": "q_2078",
+    "rfqId": "rfq_1044",
+    "vendorId": "vend_08",
+    "status": "accepted",
+    "amount": 30400,
+    "leadTimeWeeks": 10,
+    "warranty": "1-year limited",
+    "validUntil": "2026-03-03",
+    "submittedAt": "2026-02-10T13:32:44.170Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 23712
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6688
+      }
+    ]
+  },
+  {
+    "id": "q_2079",
+    "rfqId": "rfq_1028",
+    "vendorId": "vend_23",
+    "status": "expired",
+    "amount": 11800,
+    "leadTimeWeeks": 6,
+    "warranty": "2-year workmanship",
+    "validUntil": "2025-12-28",
+    "submittedAt": "2025-12-07T10:07:25.002Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 9204
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2596
+      }
+    ]
+  },
+  {
+    "id": "q_2080",
+    "rfqId": "rfq_1006",
+    "vendorId": "vend_10",
+    "status": "pending",
+    "amount": 18650,
+    "leadTimeWeeks": 12,
+    "warranty": "10-year limited",
+    "validUntil": "2026-03-24",
+    "submittedAt": "2026-03-03T00:23:10.595Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 14547
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4103
+      }
+    ]
+  },
+  {
+    "id": "q_2081",
+    "rfqId": "rfq_1031",
+    "vendorId": "vend_01",
+    "status": "submitted",
+    "amount": 45300,
+    "leadTimeWeeks": 11,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-06-11",
+    "submittedAt": "2026-05-21T14:13:26.884Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 35334
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9966
+      }
+    ]
+  },
+  {
+    "id": "q_2082",
+    "rfqId": "rfq_1095",
+    "vendorId": "vend_15",
+    "status": "submitted",
+    "amount": 32050,
+    "leadTimeWeeks": 5,
+    "warranty": "3-year limited",
+    "validUntil": "2026-05-31",
+    "submittedAt": "2026-05-10T14:31:57.900Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24999
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7051
+      }
+    ]
+  },
+  {
+    "id": "q_2083",
+    "rfqId": "rfq_1025",
+    "vendorId": "vend_20",
+    "status": "accepted",
+    "amount": 28550,
+    "leadTimeWeeks": 5,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-02-06",
+    "submittedAt": "2026-01-16T19:14:38.494Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22269
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6281
+      }
+    ]
+  },
+  {
+    "id": "q_2084",
+    "rfqId": "rfq_1089",
+    "vendorId": "vend_20",
+    "status": "expired",
+    "amount": 15100,
+    "leadTimeWeeks": 11,
+    "warranty": "1-year limited",
+    "validUntil": "2026-02-26",
+    "submittedAt": "2026-02-05T02:51:41.515Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 11778
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3322
+      }
+    ]
+  },
+  {
+    "id": "q_2085",
+    "rfqId": "rfq_1092",
+    "vendorId": "vend_19",
+    "status": "accepted",
+    "amount": 31150,
+    "leadTimeWeeks": 6,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-06-26",
+    "submittedAt": "2026-06-05T22:30:28.097Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24297
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6853
+      }
+    ]
+  },
+  {
+    "id": "q_2086",
+    "rfqId": "rfq_1044",
+    "vendorId": "vend_25",
+    "status": "declined",
+    "amount": 47850,
+    "leadTimeWeeks": 11,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-02-23",
+    "submittedAt": "2026-02-02T13:32:44.170Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 37323
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 10527
+      }
+    ]
+  },
+  {
+    "id": "q_2087",
+    "rfqId": "rfq_1005",
+    "vendorId": "vend_14",
+    "status": "submitted",
+    "amount": 33400,
+    "leadTimeWeeks": 6,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-03-11",
+    "submittedAt": "2026-02-18T15:10:43.135Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 26052
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7348
+      }
+    ]
+  },
+  {
+    "id": "q_2088",
+    "rfqId": "rfq_1016",
+    "vendorId": "vend_12",
+    "status": "submitted",
+    "amount": 7700,
+    "leadTimeWeeks": 6,
+    "warranty": "1-year limited",
+    "validUntil": "2026-06-27",
+    "submittedAt": "2026-06-06T20:38:24.973Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 6006
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 1694
+      }
+    ]
+  },
+  {
+    "id": "q_2089",
+    "rfqId": "rfq_1068",
+    "vendorId": "vend_21",
+    "status": "submitted",
+    "amount": 38050,
+    "leadTimeWeeks": 7,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-06-10",
+    "submittedAt": "2026-05-20T10:38:11.312Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29679
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8371
+      }
+    ]
+  },
+  {
+    "id": "q_2090",
+    "rfqId": "rfq_1048",
+    "vendorId": "vend_05",
+    "status": "declined",
+    "amount": 24450,
+    "leadTimeWeeks": 12,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-04-02",
+    "submittedAt": "2026-03-12T07:01:31.650Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 19071
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5379
+      }
+    ]
+  },
+  {
+    "id": "q_2091",
+    "rfqId": "rfq_1075",
+    "vendorId": "vend_20",
+    "status": "submitted",
+    "amount": 8800,
+    "leadTimeWeeks": 5,
+    "warranty": "1-year limited",
+    "validUntil": "2026-07-13",
+    "submittedAt": "2026-06-22T11:50:25.374Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 6864
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 1936
+      }
+    ]
+  },
+  {
+    "id": "q_2092",
+    "rfqId": "rfq_1006",
+    "vendorId": "vend_12",
+    "status": "pending",
+    "amount": 22500,
+    "leadTimeWeeks": 10,
+    "warranty": "3-year limited",
+    "validUntil": "2026-03-29",
+    "submittedAt": "2026-03-08T00:23:10.595Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17550
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4950
+      }
+    ]
+  },
+  {
+    "id": "q_2093",
+    "rfqId": "rfq_1012",
+    "vendorId": "vend_10",
+    "status": "accepted",
+    "amount": 12850,
+    "leadTimeWeeks": 6,
+    "warranty": "1-year limited",
+    "validUntil": "2026-07-24",
+    "submittedAt": "2026-07-03T06:31:57.793Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 10023
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2827
+      }
+    ]
+  },
+  {
+    "id": "q_2094",
+    "rfqId": "rfq_1035",
+    "vendorId": "vend_23",
+    "status": "expired",
+    "amount": 35750,
+    "leadTimeWeeks": 9,
+    "warranty": "1-year limited",
+    "validUntil": "2025-12-22",
+    "submittedAt": "2025-12-01T04:17:38.839Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 27885
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7865
+      }
+    ]
+  },
+  {
+    "id": "q_2095",
+    "rfqId": "rfq_1013",
+    "vendorId": "vend_02",
+    "status": "pending",
+    "amount": 10950,
+    "leadTimeWeeks": 10,
+    "warranty": "1-year limited",
+    "validUntil": "2026-04-21",
+    "submittedAt": "2026-03-31T04:47:19.760Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 8541
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2409
+      }
+    ]
+  },
+  {
+    "id": "q_2096",
+    "rfqId": "rfq_1070",
+    "vendorId": "vend_12",
+    "status": "submitted",
+    "amount": 51800,
+    "leadTimeWeeks": 4,
+    "warranty": "3-year limited",
+    "validUntil": "2026-05-19",
+    "submittedAt": "2026-04-28T16:03:20.026Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 40404
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 11396
+      }
+    ]
+  },
+  {
+    "id": "q_2097",
+    "rfqId": "rfq_1005",
+    "vendorId": "vend_16",
+    "status": "pending",
+    "amount": 37500,
+    "leadTimeWeeks": 7,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-03-16",
+    "submittedAt": "2026-02-23T15:10:43.135Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29250
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8250
+      }
+    ]
+  },
+  {
+    "id": "q_2098",
+    "rfqId": "rfq_1033",
+    "vendorId": "vend_14",
+    "status": "submitted",
+    "amount": 10300,
+    "leadTimeWeeks": 7,
+    "warranty": "1-year limited",
+    "validUntil": "2026-05-23",
+    "submittedAt": "2026-05-02T03:45:15.409Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 8034
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2266
+      }
+    ]
+  },
+  {
+    "id": "q_2099",
+    "rfqId": "rfq_1089",
+    "vendorId": "vend_16",
+    "status": "submitted",
+    "amount": 21600,
+    "leadTimeWeeks": 5,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-02-27",
+    "submittedAt": "2026-02-06T02:51:41.515Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 16848
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4752
+      }
+    ]
+  },
+  {
+    "id": "q_2100",
+    "rfqId": "rfq_1017",
+    "vendorId": "vend_24",
+    "status": "expired",
+    "amount": 23950,
+    "leadTimeWeeks": 11,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-03-07",
+    "submittedAt": "2026-02-14T17:59:10.478Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18681
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5269
+      }
+    ]
+  },
+  {
+    "id": "q_2101",
+    "rfqId": "rfq_1069",
+    "vendorId": "vend_23",
+    "status": "accepted",
+    "amount": 25650,
+    "leadTimeWeeks": 4,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-02-15",
+    "submittedAt": "2026-01-25T08:59:28.146Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 20007
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5643
+      }
+    ]
+  },
+  {
+    "id": "q_2102",
+    "rfqId": "rfq_1083",
+    "vendorId": "vend_23",
+    "status": "submitted",
+    "amount": 21600,
+    "leadTimeWeeks": 4,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-02-03",
+    "submittedAt": "2026-01-13T10:46:35.328Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 16848
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4752
+      }
+    ]
+  },
+  {
+    "id": "q_2103",
+    "rfqId": "rfq_1051",
+    "vendorId": "vend_07",
+    "status": "pending",
+    "amount": 61300,
+    "leadTimeWeeks": 12,
+    "warranty": "7-year structural",
+    "validUntil": "2026-04-06",
+    "submittedAt": "2026-03-16T03:53:25.240Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 47814
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 13486
+      }
+    ]
+  },
+  {
+    "id": "q_2104",
+    "rfqId": "rfq_1050",
+    "vendorId": "vend_02",
+    "status": "expired",
+    "amount": 7900,
+    "leadTimeWeeks": 12,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 6162
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 1738
+      }
+    ]
+  },
+  {
+    "id": "q_2105",
+    "rfqId": "rfq_1026",
+    "vendorId": "vend_06",
+    "status": "expired",
+    "amount": 23450,
+    "leadTimeWeeks": 8,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-03-05",
+    "submittedAt": "2026-02-12T05:52:18.473Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18291
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5159
+      }
+    ]
+  },
+  {
+    "id": "q_2106",
+    "rfqId": "rfq_1083",
+    "vendorId": "vend_10",
+    "status": "declined",
+    "amount": 23000,
+    "leadTimeWeeks": 8,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-01-30",
+    "submittedAt": "2026-01-09T10:46:35.328Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17940
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5060
+      }
+    ]
+  },
+  {
+    "id": "q_2107",
+    "rfqId": "rfq_1075",
+    "vendorId": "vend_05",
+    "status": "submitted",
+    "amount": 10200,
+    "leadTimeWeeks": 6,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-07-08",
+    "submittedAt": "2026-06-17T11:50:25.374Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 7956
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2244
+      }
+    ]
+  },
+  {
+    "id": "q_2108",
+    "rfqId": "rfq_1047",
+    "vendorId": "vend_01",
+    "status": "submitted",
+    "amount": 42900,
+    "leadTimeWeeks": 9,
+    "warranty": "10-year limited",
+    "validUntil": "2026-03-25",
+    "submittedAt": "2026-03-04T08:43:59.491Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 33462
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9438
+      }
+    ]
+  },
+  {
+    "id": "q_2109",
+    "rfqId": "rfq_1007",
+    "vendorId": "vend_08",
+    "status": "submitted",
+    "amount": 31900,
+    "leadTimeWeeks": 10,
+    "warranty": "3-year limited",
+    "validUntil": "2026-03-01",
+    "submittedAt": "2026-02-08T18:56:08.051Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24882
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7018
+      }
+    ]
+  },
+  {
+    "id": "q_2110",
+    "rfqId": "rfq_1017",
+    "vendorId": "vend_06",
+    "status": "submitted",
+    "amount": 27850,
+    "leadTimeWeeks": 6,
+    "warranty": "10-year limited",
+    "validUntil": "2026-03-03",
+    "submittedAt": "2026-02-10T17:59:10.478Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 21723
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6127
+      }
+    ]
+  },
+  {
+    "id": "q_2111",
+    "rfqId": "rfq_1092",
+    "vendorId": "vend_01",
+    "status": "submitted",
+    "amount": 33200,
+    "leadTimeWeeks": 7,
+    "warranty": "10-year limited",
+    "validUntil": "2026-06-27",
+    "submittedAt": "2026-06-06T22:30:28.097Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 25896
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7304
+      }
+    ]
+  },
+  {
+    "id": "q_2112",
+    "rfqId": "rfq_1007",
+    "vendorId": "vend_12",
+    "status": "submitted",
+    "amount": 40550,
+    "leadTimeWeeks": 8,
+    "warranty": "1-year limited",
+    "validUntil": "2026-03-12",
+    "submittedAt": "2026-02-19T18:56:08.051Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 31629
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8921
+      }
+    ]
+  },
+  {
+    "id": "q_2113",
+    "rfqId": "rfq_1001",
+    "vendorId": "vend_15",
+    "status": "submitted",
+    "amount": 39300,
+    "leadTimeWeeks": 6,
+    "warranty": "1-year limited",
+    "validUntil": "2026-07-27",
+    "submittedAt": "2026-07-06T19:55:46.054Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 30654
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8646
+      }
+    ]
+  },
+  {
+    "id": "q_2114",
+    "rfqId": "rfq_1001",
+    "vendorId": "vend_23",
+    "status": "submitted",
+    "amount": 33050,
+    "leadTimeWeeks": 11,
+    "warranty": "7-year structural",
+    "validUntil": "2026-07-22",
+    "submittedAt": "2026-07-01T19:55:46.054Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 25779
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7271
+      }
+    ]
+  },
+  {
+    "id": "q_2115",
+    "rfqId": "rfq_1075",
+    "vendorId": "vend_24",
+    "status": "submitted",
+    "amount": 10600,
+    "leadTimeWeeks": 8,
+    "warranty": "10-year limited",
+    "validUntil": "2026-07-16",
+    "submittedAt": "2026-06-25T11:50:25.374Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 8268
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2332
+      }
+    ]
+  },
+  {
+    "id": "q_2116",
+    "rfqId": "rfq_1084",
+    "vendorId": "vend_14",
+    "status": "expired",
+    "amount": 24300,
+    "leadTimeWeeks": 6,
+    "warranty": "10-year limited",
+    "validUntil": "2026-04-07",
+    "submittedAt": "2026-03-17T04:18:46.226Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18954
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5346
+      }
+    ]
+  },
+  {
+    "id": "q_2117",
+    "rfqId": "rfq_1024",
+    "vendorId": "vend_13",
+    "status": "submitted",
+    "amount": 15050,
+    "leadTimeWeeks": 7,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-06-28",
+    "submittedAt": "2026-06-07T07:32:13.069Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 11739
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3311
+      }
+    ]
+  },
+  {
+    "id": "q_2118",
+    "rfqId": "rfq_1009",
+    "vendorId": "vend_02",
+    "status": "submitted",
+    "amount": 11500,
+    "leadTimeWeeks": 4,
+    "warranty": "10-year limited",
+    "validUntil": "2026-01-03",
+    "submittedAt": "2025-12-13T04:19:22.328Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 8970
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2530
+      }
+    ]
+  },
+  {
+    "id": "q_2119",
+    "rfqId": "rfq_1048",
+    "vendorId": "vend_20",
+    "status": "declined",
+    "amount": 29050,
+    "leadTimeWeeks": 8,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-04-11",
+    "submittedAt": "2026-03-21T07:01:31.650Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22659
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6391
+      }
+    ]
+  },
+  {
+    "id": "q_2120",
+    "rfqId": "rfq_1002",
+    "vendorId": "vend_04",
+    "status": "submitted",
+    "amount": 35300,
+    "leadTimeWeeks": 11,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-04-04",
+    "submittedAt": "2026-03-14T01:28:26.213Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 27534
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7766
+      }
+    ]
+  },
+  {
+    "id": "q_2121",
+    "rfqId": "rfq_1065",
+    "vendorId": "vend_25",
+    "status": "declined",
+    "amount": 41350,
+    "leadTimeWeeks": 8,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-06-29",
+    "submittedAt": "2026-06-08T09:25:02.794Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 32253
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9097
+      }
+    ]
+  },
+  {
+    "id": "q_2122",
+    "rfqId": "rfq_1066",
+    "vendorId": "vend_10",
+    "status": "submitted",
+    "amount": 18750,
+    "leadTimeWeeks": 9,
+    "warranty": "7-year structural",
+    "validUntil": "2026-02-23",
+    "submittedAt": "2026-02-02T21:19:27.687Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 14625
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4125
+      }
+    ]
+  },
+  {
+    "id": "q_2123",
+    "rfqId": "rfq_1011",
+    "vendorId": "vend_15",
+    "status": "submitted",
+    "amount": 32500,
+    "leadTimeWeeks": 4,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 25350
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7150
+      }
+    ]
+  },
+  {
+    "id": "q_2124",
+    "rfqId": "rfq_1069",
+    "vendorId": "vend_02",
+    "status": "expired",
+    "amount": 25200,
+    "leadTimeWeeks": 10,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-02-14",
+    "submittedAt": "2026-01-24T08:59:28.146Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 19656
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5544
+      }
+    ]
+  },
+  {
+    "id": "q_2125",
+    "rfqId": "rfq_1021",
+    "vendorId": "vend_25",
+    "status": "declined",
+    "amount": 21950,
+    "leadTimeWeeks": 6,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17121
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4829
+      }
+    ]
+  },
+  {
+    "id": "q_2126",
+    "rfqId": "rfq_1099",
+    "vendorId": "vend_11",
+    "status": "submitted",
+    "amount": 40800,
+    "leadTimeWeeks": 9,
+    "warranty": "7-year structural",
+    "validUntil": "2026-06-27",
+    "submittedAt": "2026-06-06T22:52:19.251Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 31824
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8976
+      }
+    ]
+  },
+  {
+    "id": "q_2127",
+    "rfqId": "rfq_1079",
+    "vendorId": "vend_10",
+    "status": "declined",
+    "amount": 29450,
+    "leadTimeWeeks": 12,
+    "warranty": "10-year limited",
+    "validUntil": "2026-03-08",
+    "submittedAt": "2026-02-15T11:58:58.544Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22971
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6479
+      }
+    ]
+  },
+  {
+    "id": "q_2128",
+    "rfqId": "rfq_1073",
+    "vendorId": "vend_16",
+    "status": "declined",
+    "amount": 16350,
+    "leadTimeWeeks": 6,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-01-14",
+    "submittedAt": "2025-12-24T13:17:01.160Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 12753
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3597
+      }
+    ]
+  },
+  {
+    "id": "q_2129",
+    "rfqId": "rfq_1023",
+    "vendorId": "vend_05",
+    "status": "submitted",
+    "amount": 31500,
+    "leadTimeWeeks": 11,
+    "warranty": "7-year structural",
+    "validUntil": "2026-04-13",
+    "submittedAt": "2026-03-23T16:57:18.019Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24570
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6930
+      }
+    ]
+  },
+  {
+    "id": "q_2130",
+    "rfqId": "rfq_1068",
+    "vendorId": "vend_12",
+    "status": "pending",
+    "amount": 44300,
+    "leadTimeWeeks": 9,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-05-31",
+    "submittedAt": "2026-05-10T10:38:11.312Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 34554
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9746
+      }
+    ]
+  },
+  {
+    "id": "q_2131",
+    "rfqId": "rfq_1055",
+    "vendorId": "vend_25",
+    "status": "submitted",
+    "amount": 37950,
+    "leadTimeWeeks": 4,
+    "warranty": "10-year limited",
+    "validUntil": "2026-07-25",
+    "submittedAt": "2026-07-04T12:16:31.517Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29601
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8349
+      }
+    ]
+  },
+  {
+    "id": "q_2132",
+    "rfqId": "rfq_1045",
+    "vendorId": "vend_15",
+    "status": "pending",
+    "amount": 38250,
+    "leadTimeWeeks": 12,
+    "warranty": "10-year limited",
+    "validUntil": "2026-03-27",
+    "submittedAt": "2026-03-06T00:29:43.896Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29835
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8415
+      }
+    ]
+  },
+  {
+    "id": "q_2133",
+    "rfqId": "rfq_1067",
+    "vendorId": "vend_21",
+    "status": "submitted",
+    "amount": 22450,
+    "leadTimeWeeks": 6,
+    "warranty": "10-year limited",
+    "validUntil": "2026-04-23",
+    "submittedAt": "2026-04-02T02:56:13.576Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17511
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4939
+      }
+    ]
+  },
+  {
+    "id": "q_2134",
+    "rfqId": "rfq_1036",
+    "vendorId": "vend_22",
+    "status": "pending",
+    "amount": 28600,
+    "leadTimeWeeks": 10,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-07-15",
+    "submittedAt": "2026-06-24T23:27:32.181Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22308
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6292
+      }
+    ]
+  },
+  {
+    "id": "q_2135",
+    "rfqId": "rfq_1029",
+    "vendorId": "vend_15",
+    "status": "submitted",
+    "amount": 64900,
+    "leadTimeWeeks": 12,
+    "warranty": "7-year structural",
+    "validUntil": "2026-04-28",
+    "submittedAt": "2026-04-07T12:10:49.641Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 50622
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 14278
+      }
+    ]
+  },
+  {
+    "id": "q_2136",
+    "rfqId": "rfq_1043",
+    "vendorId": "vend_02",
+    "status": "pending",
+    "amount": 9100,
+    "leadTimeWeeks": 9,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-03-10",
+    "submittedAt": "2026-02-17T12:03:04.222Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 7098
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2002
+      }
+    ]
+  },
+  {
+    "id": "q_2137",
+    "rfqId": "rfq_1020",
+    "vendorId": "vend_12",
+    "status": "submitted",
+    "amount": 40050,
+    "leadTimeWeeks": 10,
+    "warranty": "3-year limited",
+    "validUntil": "2026-01-25",
+    "submittedAt": "2026-01-04T02:03:30.720Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 31239
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8811
+      }
+    ]
+  },
+  {
+    "id": "q_2138",
+    "rfqId": "rfq_1011",
+    "vendorId": "vend_12",
+    "status": "pending",
+    "amount": 53500,
+    "leadTimeWeeks": 12,
+    "warranty": "10-year limited",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 41730
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 11770
+      }
+    ]
+  },
+  {
+    "id": "q_2139",
+    "rfqId": "rfq_1059",
+    "vendorId": "vend_01",
+    "status": "expired",
+    "amount": 48200,
+    "leadTimeWeeks": 6,
+    "warranty": "1-year limited",
+    "validUntil": "2026-05-24",
+    "submittedAt": "2026-05-03T08:07:41.329Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 37596
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 10604
+      }
+    ]
+  },
+  {
+    "id": "q_2140",
+    "rfqId": "rfq_1069",
+    "vendorId": "vend_14",
+    "status": "submitted",
+    "amount": 18750,
+    "leadTimeWeeks": 8,
+    "warranty": "3-year limited",
+    "validUntil": "2026-02-17",
+    "submittedAt": "2026-01-27T08:59:28.146Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 14625
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4125
+      }
+    ]
+  },
+  {
+    "id": "q_2141",
+    "rfqId": "rfq_1081",
+    "vendorId": "vend_14",
+    "status": "accepted",
+    "amount": 32050,
+    "leadTimeWeeks": 10,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-04-14",
+    "submittedAt": "2026-03-24T11:59:34.930Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24999
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7051
+      }
+    ]
+  },
+  {
+    "id": "q_2142",
+    "rfqId": "rfq_1010",
+    "vendorId": "vend_04",
+    "status": "accepted",
+    "amount": 21400,
+    "leadTimeWeeks": 9,
+    "warranty": "10-year limited",
+    "validUntil": "2026-07-08",
+    "submittedAt": "2026-06-17T13:23:01.568Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 16692
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4708
+      }
+    ]
+  },
+  {
+    "id": "q_2143",
+    "rfqId": "rfq_1048",
+    "vendorId": "vend_08",
+    "status": "declined",
+    "amount": 29650,
+    "leadTimeWeeks": 8,
+    "warranty": "1-year limited",
+    "validUntil": "2026-04-03",
+    "submittedAt": "2026-03-13T07:01:31.650Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 23127
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6523
+      }
+    ]
+  },
+  {
+    "id": "q_2144",
+    "rfqId": "rfq_1055",
+    "vendorId": "vend_25",
+    "status": "submitted",
+    "amount": 45050,
+    "leadTimeWeeks": 10,
+    "warranty": "10-year limited",
+    "validUntil": "2026-07-20",
+    "submittedAt": "2026-06-29T12:16:31.517Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 35139
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9911
+      }
+    ]
+  },
+  {
+    "id": "q_2145",
+    "rfqId": "rfq_1017",
+    "vendorId": "vend_20",
+    "status": "submitted",
+    "amount": 17150,
+    "leadTimeWeeks": 8,
+    "warranty": "7-year structural",
+    "validUntil": "2026-03-04",
+    "submittedAt": "2026-02-11T17:59:10.478Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 13377
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3773
+      }
+    ]
+  },
+  {
+    "id": "q_2146",
+    "rfqId": "rfq_1030",
+    "vendorId": "vend_08",
+    "status": "pending",
+    "amount": 20900,
+    "leadTimeWeeks": 12,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-03-04",
+    "submittedAt": "2026-02-11T08:44:44.305Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 16302
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4598
+      }
+    ]
+  },
+  {
+    "id": "q_2147",
+    "rfqId": "rfq_1019",
+    "vendorId": "vend_10",
+    "status": "submitted",
+    "amount": 29500,
+    "leadTimeWeeks": 8,
+    "warranty": "10-year limited",
+    "validUntil": "2026-01-29",
+    "submittedAt": "2026-01-08T18:44:03.573Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 23010
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6490
+      }
+    ]
+  },
+  {
+    "id": "q_2148",
+    "rfqId": "rfq_1023",
+    "vendorId": "vend_03",
+    "status": "submitted",
+    "amount": 30650,
+    "leadTimeWeeks": 5,
+    "warranty": "10-year limited",
+    "validUntil": "2026-04-18",
+    "submittedAt": "2026-03-28T16:57:18.019Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 23907
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6743
+      }
+    ]
+  },
+  {
+    "id": "q_2149",
+    "rfqId": "rfq_1064",
+    "vendorId": "vend_06",
+    "status": "submitted",
+    "amount": 47250,
+    "leadTimeWeeks": 5,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-07-25",
+    "submittedAt": "2026-07-04T02:18:14.633Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 36855
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 10395
+      }
+    ]
+  },
+  {
+    "id": "q_2150",
+    "rfqId": "rfq_1051",
+    "vendorId": "vend_23",
+    "status": "pending",
+    "amount": 60500,
+    "leadTimeWeeks": 6,
+    "warranty": "3-year limited",
+    "validUntil": "2026-04-01",
+    "submittedAt": "2026-03-11T03:53:25.240Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 47190
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 13310
+      }
+    ]
+  },
+  {
+    "id": "q_2151",
+    "rfqId": "rfq_1066",
+    "vendorId": "vend_24",
+    "status": "submitted",
+    "amount": 14550,
+    "leadTimeWeeks": 8,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-02-25",
+    "submittedAt": "2026-02-04T21:19:27.687Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 11349
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3201
+      }
+    ]
+  },
+  {
+    "id": "q_2152",
+    "rfqId": "rfq_1043",
+    "vendorId": "vend_05",
+    "status": "submitted",
+    "amount": 10850,
+    "leadTimeWeeks": 4,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-03-08",
+    "submittedAt": "2026-02-15T12:03:04.222Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 8463
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2387
+      }
+    ]
+  },
+  {
+    "id": "q_2153",
+    "rfqId": "rfq_1051",
+    "vendorId": "vend_19",
+    "status": "pending",
+    "amount": 50150,
+    "leadTimeWeeks": 7,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-04-05",
+    "submittedAt": "2026-03-15T03:53:25.240Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 39117
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 11033
+      }
+    ]
+  },
+  {
+    "id": "q_2154",
+    "rfqId": "rfq_1048",
+    "vendorId": "vend_18",
+    "status": "submitted",
+    "amount": 27600,
+    "leadTimeWeeks": 8,
+    "warranty": "10-year limited",
+    "validUntil": "2026-04-09",
+    "submittedAt": "2026-03-19T07:01:31.650Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 21528
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6072
+      }
+    ]
+  },
+  {
+    "id": "q_2155",
+    "rfqId": "rfq_1095",
+    "vendorId": "vend_02",
+    "status": "pending",
+    "amount": 22000,
+    "leadTimeWeeks": 4,
+    "warranty": "7-year structural",
+    "validUntil": "2026-06-05",
+    "submittedAt": "2026-05-15T14:31:57.900Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17160
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4840
+      }
+    ]
+  },
+  {
+    "id": "q_2156",
+    "rfqId": "rfq_1043",
+    "vendorId": "vend_08",
+    "status": "submitted",
+    "amount": 13800,
+    "leadTimeWeeks": 4,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-03-10",
+    "submittedAt": "2026-02-17T12:03:04.222Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 10764
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3036
+      }
+    ]
+  },
+  {
+    "id": "q_2157",
+    "rfqId": "rfq_1053",
+    "vendorId": "vend_04",
+    "status": "submitted",
+    "amount": 19700,
+    "leadTimeWeeks": 6,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-01-21",
+    "submittedAt": "2025-12-31T02:02:46.996Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 15366
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4334
+      }
+    ]
+  },
+  {
+    "id": "q_2158",
+    "rfqId": "rfq_1081",
+    "vendorId": "vend_06",
+    "status": "expired",
+    "amount": 30150,
+    "leadTimeWeeks": 5,
+    "warranty": "1-year limited",
+    "validUntil": "2026-04-08",
+    "submittedAt": "2026-03-18T11:59:34.930Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 23517
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6633
+      }
+    ]
+  },
+  {
+    "id": "q_2159",
+    "rfqId": "rfq_1025",
+    "vendorId": "vend_15",
+    "status": "declined",
+    "amount": 20000,
+    "leadTimeWeeks": 7,
+    "warranty": "7-year structural",
+    "validUntil": "2026-01-29",
+    "submittedAt": "2026-01-08T19:14:38.494Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 15600
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4400
+      }
+    ]
+  },
+  {
+    "id": "q_2160",
+    "rfqId": "rfq_1010",
+    "vendorId": "vend_03",
+    "status": "expired",
+    "amount": 23500,
+    "leadTimeWeeks": 10,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-07-04",
+    "submittedAt": "2026-06-13T13:23:01.568Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18330
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5170
+      }
+    ]
+  },
+  {
+    "id": "q_2161",
+    "rfqId": "rfq_1084",
+    "vendorId": "vend_17",
+    "status": "accepted",
+    "amount": 24900,
+    "leadTimeWeeks": 7,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-04-07",
+    "submittedAt": "2026-03-17T04:18:46.226Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 19422
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5478
+      }
+    ]
+  },
+  {
+    "id": "q_2162",
+    "rfqId": "rfq_1011",
+    "vendorId": "vend_25",
+    "status": "pending",
+    "amount": 34850,
+    "leadTimeWeeks": 11,
+    "warranty": "10-year limited",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 27183
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7667
+      }
+    ]
+  },
+  {
+    "id": "q_2163",
+    "rfqId": "rfq_1042",
+    "vendorId": "vend_06",
+    "status": "pending",
+    "amount": 42850,
+    "leadTimeWeeks": 8,
+    "warranty": "7-year structural",
+    "validUntil": "2026-06-05",
+    "submittedAt": "2026-05-15T07:45:47.887Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 33423
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9427
+      }
+    ]
+  },
+  {
+    "id": "q_2164",
+    "rfqId": "rfq_1035",
+    "vendorId": "vend_09",
+    "status": "declined",
+    "amount": 29350,
+    "leadTimeWeeks": 11,
+    "warranty": "1-year limited",
+    "validUntil": "2025-12-21",
+    "submittedAt": "2025-11-30T04:17:38.839Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22893
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6457
+      }
+    ]
+  },
+  {
+    "id": "q_2165",
+    "rfqId": "rfq_1024",
+    "vendorId": "vend_11",
+    "status": "pending",
+    "amount": 17150,
+    "leadTimeWeeks": 12,
+    "warranty": "10-year limited",
+    "validUntil": "2026-06-29",
+    "submittedAt": "2026-06-08T07:32:13.069Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 13377
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3773
+      }
+    ]
+  },
+  {
+    "id": "q_2166",
+    "rfqId": "rfq_1026",
+    "vendorId": "vend_21",
+    "status": "declined",
+    "amount": 31800,
+    "leadTimeWeeks": 9,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-03-11",
+    "submittedAt": "2026-02-18T05:52:18.473Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24804
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6996
+      }
+    ]
+  },
+  {
+    "id": "q_2167",
+    "rfqId": "rfq_1100",
+    "vendorId": "vend_05",
+    "status": "submitted",
+    "amount": 23750,
+    "leadTimeWeeks": 6,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-05-18",
+    "submittedAt": "2026-04-27T08:18:15.181Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 18525
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5225
+      }
+    ]
+  },
+  {
+    "id": "q_2168",
+    "rfqId": "rfq_1042",
+    "vendorId": "vend_21",
+    "status": "pending",
+    "amount": 43500,
+    "leadTimeWeeks": 6,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-06-11",
+    "submittedAt": "2026-05-21T07:45:47.887Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 33930
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9570
+      }
+    ]
+  },
+  {
+    "id": "q_2169",
+    "rfqId": "rfq_1055",
+    "vendorId": "vend_01",
+    "status": "submitted",
+    "amount": 48950,
+    "leadTimeWeeks": 7,
+    "warranty": "1-year limited",
+    "validUntil": "2026-07-22",
+    "submittedAt": "2026-07-01T12:16:31.517Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 38181
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 10769
+      }
+    ]
+  },
+  {
+    "id": "q_2170",
+    "rfqId": "rfq_1086",
+    "vendorId": "vend_10",
+    "status": "pending",
+    "amount": 13100,
+    "leadTimeWeeks": 11,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-04-09",
+    "submittedAt": "2026-03-19T18:34:55.346Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 10218
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 2882
+      }
+    ]
+  },
+  {
+    "id": "q_2171",
+    "rfqId": "rfq_1021",
+    "vendorId": "vend_20",
+    "status": "declined",
+    "amount": 14850,
+    "leadTimeWeeks": 9,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 11583
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 3267
+      }
+    ]
+  },
+  {
+    "id": "q_2172",
+    "rfqId": "rfq_1035",
+    "vendorId": "vend_13",
+    "status": "declined",
+    "amount": 39300,
+    "leadTimeWeeks": 11,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2025-12-19",
+    "submittedAt": "2025-11-28T04:17:38.839Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 30654
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8646
+      }
+    ]
+  },
+  {
+    "id": "q_2173",
+    "rfqId": "rfq_1054",
+    "vendorId": "vend_04",
+    "status": "submitted",
+    "amount": 28750,
+    "leadTimeWeeks": 7,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-08-27",
+    "submittedAt": "2026-08-06T00:00:00.000Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22425
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6325
+      }
+    ]
+  },
+  {
+    "id": "q_2174",
+    "rfqId": "rfq_1055",
+    "vendorId": "vend_12",
+    "status": "submitted",
+    "amount": 60550,
+    "leadTimeWeeks": 10,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-07-18",
+    "submittedAt": "2026-06-27T12:16:31.517Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 47229
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 13321
+      }
+    ]
+  },
+  {
+    "id": "q_2175",
+    "rfqId": "rfq_1060",
+    "vendorId": "vend_15",
+    "status": "submitted",
+    "amount": 49000,
+    "leadTimeWeeks": 10,
+    "warranty": "10-year limited",
+    "validUntil": "2026-06-20",
+    "submittedAt": "2026-05-30T18:47:31.063Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 38220
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 10780
+      }
+    ]
+  },
+  {
+    "id": "q_2176",
+    "rfqId": "rfq_1072",
+    "vendorId": "vend_03",
+    "status": "submitted",
+    "amount": 36550,
+    "leadTimeWeeks": 12,
+    "warranty": "10-year limited",
+    "validUntil": "2026-02-11",
+    "submittedAt": "2026-01-21T20:58:48.322Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 28509
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8041
+      }
+    ]
+  },
+  {
+    "id": "q_2177",
+    "rfqId": "rfq_1020",
+    "vendorId": "vend_10",
+    "status": "expired",
+    "amount": 37950,
+    "leadTimeWeeks": 6,
+    "warranty": "3-year limited",
+    "validUntil": "2026-01-23",
+    "submittedAt": "2026-01-02T02:03:30.720Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29601
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8349
+      }
+    ]
+  },
+  {
+    "id": "q_2178",
+    "rfqId": "rfq_1099",
+    "vendorId": "vend_20",
+    "status": "submitted",
+    "amount": 35100,
+    "leadTimeWeeks": 12,
+    "warranty": "7-year structural",
+    "validUntil": "2026-06-26",
+    "submittedAt": "2026-06-05T22:52:19.251Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 27378
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7722
+      }
+    ]
+  },
+  {
+    "id": "q_2179",
+    "rfqId": "rfq_1073",
+    "vendorId": "vend_03",
+    "status": "expired",
+    "amount": 20150,
+    "leadTimeWeeks": 4,
+    "warranty": "3-year limited",
+    "validUntil": "2026-01-11",
+    "submittedAt": "2025-12-21T13:17:01.160Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 15717
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4433
+      }
+    ]
+  },
+  {
+    "id": "q_2180",
+    "rfqId": "rfq_1087",
+    "vendorId": "vend_03",
+    "status": "submitted",
+    "amount": 22200,
+    "leadTimeWeeks": 6,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-01-20",
+    "submittedAt": "2025-12-30T12:40:56.393Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 17316
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4884
+      }
+    ]
+  },
+  {
+    "id": "q_2181",
+    "rfqId": "rfq_1082",
+    "vendorId": "vend_20",
+    "status": "expired",
+    "amount": 35250,
+    "leadTimeWeeks": 9,
+    "warranty": "7-year structural",
+    "validUntil": "2026-05-04",
+    "submittedAt": "2026-04-13T10:00:58.223Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 27495
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7755
+      }
+    ]
+  },
+  {
+    "id": "q_2182",
+    "rfqId": "rfq_1062",
+    "vendorId": "vend_25",
+    "status": "submitted",
+    "amount": 27850,
+    "leadTimeWeeks": 10,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-06-19",
+    "submittedAt": "2026-05-29T11:04:28.949Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 21723
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6127
+      }
+    ]
+  },
+  {
+    "id": "q_2183",
+    "rfqId": "rfq_1072",
+    "vendorId": "vend_04",
+    "status": "submitted",
+    "amount": 43150,
+    "leadTimeWeeks": 6,
+    "warranty": "1-year limited",
+    "validUntil": "2026-02-03",
+    "submittedAt": "2026-01-13T20:58:48.322Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 33657
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9493
+      }
+    ]
+  },
+  {
+    "id": "q_2184",
+    "rfqId": "rfq_1054",
+    "vendorId": "vend_04",
+    "status": "declined",
+    "amount": 28900,
+    "leadTimeWeeks": 12,
+    "warranty": "3-year limited",
+    "validUntil": "2026-08-21",
+    "submittedAt": "2026-07-31T10:19:01.743Z",
+    "notes": "Includes soft-close hardware and on-site install.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 22542
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6358
+      }
+    ]
+  },
+  {
+    "id": "q_2185",
+    "rfqId": "rfq_1095",
+    "vendorId": "vend_04",
+    "status": "submitted",
+    "amount": 27150,
+    "leadTimeWeeks": 8,
+    "warranty": "1-year limited",
+    "validUntil": "2026-06-05",
+    "submittedAt": "2026-05-15T14:31:57.900Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "wardrobe cabinetry package",
+        "quantity": 1,
+        "unitPrice": 21177
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5973
+      }
+    ]
+  },
+  {
+    "id": "q_2186",
+    "rfqId": "rfq_1060",
+    "vendorId": "vend_24",
+    "status": "pending",
+    "amount": 56850,
+    "leadTimeWeeks": 12,
+    "warranty": "1-year limited",
+    "validUntil": "2026-06-19",
+    "submittedAt": "2026-05-29T18:47:31.063Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 44343
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 12507
+      }
+    ]
+  },
+  {
+    "id": "q_2187",
+    "rfqId": "rfq_1003",
+    "vendorId": "vend_18",
+    "status": "pending",
+    "amount": 32700,
+    "leadTimeWeeks": 10,
+    "warranty": "Lifetime structural",
+    "validUntil": "2025-12-11",
+    "submittedAt": "2025-11-20T03:47:45.497Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 25506
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7194
+      }
+    ]
+  },
+  {
+    "id": "q_2188",
+    "rfqId": "rfq_1036",
+    "vendorId": "vend_12",
+    "status": "pending",
+    "amount": 26150,
+    "leadTimeWeeks": 9,
+    "warranty": "10-year limited",
+    "validUntil": "2026-07-12",
+    "submittedAt": "2026-06-21T23:27:32.181Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 20397
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 5753
+      }
+    ]
+  },
+  {
+    "id": "q_2189",
+    "rfqId": "rfq_1005",
+    "vendorId": "vend_07",
+    "status": "submitted",
+    "amount": 44000,
+    "leadTimeWeeks": 4,
+    "warranty": "10-year limited",
+    "validUntil": "2026-03-16",
+    "submittedAt": "2026-02-23T15:10:43.135Z",
+    "notes": "Paint-grade primed; final color by owner.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 34320
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9680
+      }
+    ]
+  },
+  {
+    "id": "q_2190",
+    "rfqId": "rfq_1035",
+    "vendorId": "vend_08",
+    "status": "expired",
+    "amount": 27800,
+    "leadTimeWeeks": 6,
+    "warranty": "2-year workmanship",
+    "validUntil": "2025-12-25",
+    "submittedAt": "2025-12-04T04:17:38.839Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 21684
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6116
+      }
+    ]
+  },
+  {
+    "id": "q_2191",
+    "rfqId": "rfq_1024",
+    "vendorId": "vend_14",
+    "status": "submitted",
+    "amount": 19500,
+    "leadTimeWeeks": 11,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2026-07-06",
+    "submittedAt": "2026-06-15T07:32:13.069Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "office cabinetry package",
+        "quantity": 1,
+        "unitPrice": 15210
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4290
+      }
+    ]
+  },
+  {
+    "id": "q_2192",
+    "rfqId": "rfq_1010",
+    "vendorId": "vend_12",
+    "status": "expired",
+    "amount": 19550,
+    "leadTimeWeeks": 7,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-06-27",
+    "submittedAt": "2026-06-06T13:23:01.568Z",
+    "notes": "Appliance panels quoted separately if needed.",
+    "lineItems": [
+      {
+        "description": "bathroom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 15249
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 4301
+      }
+    ]
+  },
+  {
+    "id": "q_2193",
+    "rfqId": "rfq_1023",
+    "vendorId": "vend_01",
+    "status": "submitted",
+    "amount": 34300,
+    "leadTimeWeeks": 8,
+    "warranty": "3-year limited",
+    "validUntil": "2026-04-09",
+    "submittedAt": "2026-03-19T16:57:18.019Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 26754
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7546
+      }
+    ]
+  },
+  {
+    "id": "q_2194",
+    "rfqId": "rfq_1092",
+    "vendorId": "vend_04",
+    "status": "expired",
+    "amount": 30800,
+    "leadTimeWeeks": 5,
+    "warranty": "7-year structural",
+    "validUntil": "2026-07-01",
+    "submittedAt": "2026-06-10T22:30:28.097Z",
+    "notes": "Site template and delivery included.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24024
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 6776
+      }
+    ]
+  },
+  {
+    "id": "q_2195",
+    "rfqId": "rfq_1019",
+    "vendorId": "vend_23",
+    "status": "pending",
+    "amount": 37550,
+    "leadTimeWeeks": 11,
+    "warranty": "Lifetime structural",
+    "validUntil": "2026-01-31",
+    "submittedAt": "2026-01-10T18:44:03.573Z",
+    "notes": "Faster lead time available with deposit.",
+    "lineItems": [
+      {
+        "description": "laundry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29289
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8261
+      }
+    ]
+  },
+  {
+    "id": "q_2196",
+    "rfqId": "rfq_1051",
+    "vendorId": "vend_18",
+    "status": "submitted",
+    "amount": 56350,
+    "leadTimeWeeks": 11,
+    "warranty": "1-year limited",
+    "validUntil": "2026-04-01",
+    "submittedAt": "2026-03-11T03:53:25.240Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "kitchen cabinetry package",
+        "quantity": 1,
+        "unitPrice": 43953
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 12397
+      }
+    ]
+  },
+  {
+    "id": "q_2197",
+    "rfqId": "rfq_1084",
+    "vendorId": "vend_25",
+    "status": "submitted",
+    "amount": 32000,
+    "leadTimeWeeks": 4,
+    "warranty": "10-year limited",
+    "validUntil": "2026-04-05",
+    "submittedAt": "2026-03-15T04:18:46.226Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 24960
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7040
+      }
+    ]
+  },
+  {
+    "id": "q_2198",
+    "rfqId": "rfq_1060",
+    "vendorId": "vend_07",
+    "status": "pending",
+    "amount": 43850,
+    "leadTimeWeeks": 5,
+    "warranty": "2-year workmanship",
+    "validUntil": "2026-06-12",
+    "submittedAt": "2026-05-22T18:47:31.063Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "pantry cabinetry package",
+        "quantity": 1,
+        "unitPrice": 34203
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 9647
+      }
+    ]
+  },
+  {
+    "id": "q_2199",
+    "rfqId": "rfq_1065",
+    "vendorId": "vend_06",
+    "status": "expired",
+    "amount": 37500,
+    "leadTimeWeeks": 11,
+    "warranty": "7-year structural",
+    "validUntil": "2026-06-22",
+    "submittedAt": "2026-06-01T09:25:02.794Z",
+    "notes": "Premium box construction with grain-matched faces.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 29250
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 8250
+      }
+    ]
+  },
+  {
+    "id": "q_2200",
+    "rfqId": "rfq_1003",
+    "vendorId": "vend_09",
+    "status": "submitted",
+    "amount": 33600,
+    "leadTimeWeeks": 4,
+    "warranty": "5-year craftsmanship",
+    "validUntil": "2025-12-15",
+    "submittedAt": "2025-11-24T03:47:45.497Z",
+    "notes": "Competitive mid-range package with standard pulls.",
+    "lineItems": [
+      {
+        "description": "custom cabinetry package",
+        "quantity": 1,
+        "unitPrice": 26208
+      },
+      {
+        "description": "Hardware & install",
+        "quantity": 1,
+        "unitPrice": 7392
+      }
+    ]
+  }
+]

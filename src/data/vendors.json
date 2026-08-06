@@ -1,0 +1,745 @@
+[
+  {
+    "id": "vend_01",
+    "name": "Northwood Millworks",
+    "specialty": [
+      "kitchen",
+      "bathroom",
+      "wardrobe",
+      "office"
+    ],
+    "rating": 4.48,
+    "reviews": 240,
+    "location": "Daly City, CA",
+    "zip": "94015",
+    "city": "Daly City",
+    "state": "CA",
+    "responseTime": "< 4 hrs",
+    "capacity": "available",
+    "avatar": "NM",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=NorthwoodMillworks&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 423,
+    "avgLeadTime": "5–7 weeks",
+    "yearsInBusiness": 18,
+    "materials": [
+      "Paint-grade maple",
+      "European plywood",
+      "Melamine with oak edge banding"
+    ],
+    "defaultWarranty": "10-year limited",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_02",
+    "name": "Harbor Cabinet Co.",
+    "specialty": [
+      "wardrobe",
+      "kitchen"
+    ],
+    "rating": 4.54,
+    "reviews": 212,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "city": "Palo Alto",
+    "state": "CA",
+    "responseTime": "< 6 hrs",
+    "capacity": "available",
+    "avatar": "HC",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=HarborCabinetCo.&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 445,
+    "avgLeadTime": "8–10 weeks",
+    "yearsInBusiness": 18,
+    "materials": [
+      "Lacquered MDF",
+      "Paint-grade MDF",
+      "White oak veneer"
+    ],
+    "defaultWarranty": "3-year limited",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_03",
+    "name": "Lumen Joinery",
+    "specialty": [
+      "kitchen",
+      "pantry",
+      "office",
+      "bathroom"
+    ],
+    "rating": 4.26,
+    "reviews": 220,
+    "location": "Daly City, CA",
+    "zip": "94015",
+    "city": "Daly City",
+    "state": "CA",
+    "responseTime": "< 3 hrs",
+    "capacity": "available",
+    "avatar": "LJ",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=LumenJoinery&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 254,
+    "avgLeadTime": "6–8 weeks",
+    "yearsInBusiness": 4,
+    "materials": [
+      "Birch plywood",
+      "Walnut veneer on plywood",
+      "Solid walnut"
+    ],
+    "defaultWarranty": "5-year craftsmanship",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_04",
+    "name": "Cedar & Stone",
+    "specialty": [
+      "office",
+      "kitchen",
+      "bathroom",
+      "wardrobe"
+    ],
+    "rating": 4.21,
+    "reviews": 87,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "city": "Walnut Creek",
+    "state": "CA",
+    "responseTime": "< 12 hrs",
+    "capacity": "full",
+    "avatar": "CS",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Cedar%26Stone&backgroundColor=f5f5f4",
+    "verified": false,
+    "completedJobs": 272,
+    "avgLeadTime": "8–10 weeks",
+    "yearsInBusiness": 14,
+    "materials": [
+      "Solid walnut",
+      "White oak veneer"
+    ],
+    "defaultWarranty": "3-year limited",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_05",
+    "name": "atelier Form",
+    "specialty": [
+      "pantry",
+      "office",
+      "custom",
+      "bathroom"
+    ],
+    "rating": 4.6,
+    "reviews": 178,
+    "location": "San Rafael, CA",
+    "zip": "94901",
+    "city": "San Rafael",
+    "state": "CA",
+    "responseTime": "< 2 hrs",
+    "capacity": "available",
+    "avatar": "AF",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=atelierForm&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 173,
+    "avgLeadTime": "8–10 weeks",
+    "yearsInBusiness": 29,
+    "materials": [
+      "Paint-grade MDF",
+      "Paint-grade maple",
+      "Birch plywood"
+    ],
+    "defaultWarranty": "1-year limited",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_06",
+    "name": "Pacific Veneer Works",
+    "specialty": [
+      "laundry",
+      "custom",
+      "wardrobe",
+      "office"
+    ],
+    "rating": 4.29,
+    "reviews": 209,
+    "location": "Santa Rosa, CA",
+    "zip": "95401",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "responseTime": "< 4 hrs",
+    "capacity": "available",
+    "avatar": "PV",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=PacificVeneerWorks&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 334,
+    "avgLeadTime": "5–7 weeks",
+    "yearsInBusiness": 28,
+    "materials": [
+      "Melamine with oak edge banding",
+      "European plywood"
+    ],
+    "defaultWarranty": "Lifetime structural",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_07",
+    "name": "Bay Joinery Studio",
+    "specialty": [
+      "pantry",
+      "kitchen",
+      "office"
+    ],
+    "rating": 4.57,
+    "reviews": 106,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "city": "Palo Alto",
+    "state": "CA",
+    "responseTime": "< 3 hrs",
+    "capacity": "limited",
+    "avatar": "BJ",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=BayJoineryStudio&backgroundColor=f5f5f4",
+    "verified": false,
+    "completedJobs": 119,
+    "avgLeadTime": "4–6 weeks",
+    "yearsInBusiness": 34,
+    "materials": [
+      "Paint-grade maple",
+      "Birch plywood",
+      "Solid walnut"
+    ],
+    "defaultWarranty": "1-year limited",
+    "pendingApproval": true
+  },
+  {
+    "id": "vend_08",
+    "name": "Redwood Cabinet Works",
+    "specialty": [
+      "office",
+      "laundry",
+      "kitchen",
+      "pantry"
+    ],
+    "rating": 4.7,
+    "reviews": 209,
+    "location": "San Jose, CA",
+    "zip": "95112",
+    "city": "San Jose",
+    "state": "CA",
+    "responseTime": "< 8 hrs",
+    "capacity": "available",
+    "avatar": "RC",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=RedwoodCabinetWorks&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 434,
+    "avgLeadTime": "6–8 weeks",
+    "yearsInBusiness": 7,
+    "materials": [
+      "Birch plywood",
+      "Lacquered MDF"
+    ],
+    "defaultWarranty": "7-year structural",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_09",
+    "name": "Mission Mill Co.",
+    "specialty": [
+      "bathroom",
+      "custom"
+    ],
+    "rating": 4.48,
+    "reviews": 90,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "city": "Berkeley",
+    "state": "CA",
+    "responseTime": "< 2 hrs",
+    "capacity": "available",
+    "avatar": "MM",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=MissionMillCo.&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 164,
+    "avgLeadTime": "7–9 weeks",
+    "yearsInBusiness": 27,
+    "materials": [
+      "White oak solid",
+      "Melamine with oak edge banding",
+      "Walnut veneer on plywood"
+    ],
+    "defaultWarranty": "1-year limited",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_10",
+    "name": "Hillside Cabinetry",
+    "specialty": [
+      "bathroom",
+      "office",
+      "kitchen",
+      "laundry"
+    ],
+    "rating": 4.91,
+    "reviews": 239,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "city": "Walnut Creek",
+    "state": "CA",
+    "responseTime": "< 2 hrs",
+    "capacity": "available",
+    "avatar": "HC",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=HillsideCabinetry&backgroundColor=f5f5f4",
+    "verified": false,
+    "completedJobs": 54,
+    "avgLeadTime": "4–6 weeks",
+    "yearsInBusiness": 31,
+    "materials": [
+      "Lacquered MDF",
+      "Birch plywood"
+    ],
+    "defaultWarranty": "2-year workmanship",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_11",
+    "name": "Oak & Iron Millworks",
+    "specialty": [
+      "bathroom",
+      "office",
+      "wardrobe",
+      "laundry"
+    ],
+    "rating": 4.93,
+    "reviews": 65,
+    "location": "Santa Rosa, CA",
+    "zip": "95401",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "responseTime": "< 6 hrs",
+    "capacity": "limited",
+    "avatar": "OI",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Oak%26IronMillworks&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 181,
+    "avgLeadTime": "8–10 weeks",
+    "yearsInBusiness": 17,
+    "materials": [
+      "Walnut veneer on plywood",
+      "Paint-grade maple"
+    ],
+    "defaultWarranty": "2-year workmanship",
+    "pendingApproval": true
+  },
+  {
+    "id": "vend_12",
+    "name": "Golden Gate Cabinets",
+    "specialty": [
+      "laundry",
+      "wardrobe",
+      "bathroom"
+    ],
+    "rating": 4.52,
+    "reviews": 205,
+    "location": "Santa Rosa, CA",
+    "zip": "95401",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "responseTime": "< 12 hrs",
+    "capacity": "available",
+    "avatar": "GG",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=GoldenGateCabinets&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 203,
+    "avgLeadTime": "4–6 weeks",
+    "yearsInBusiness": 28,
+    "materials": [
+      "European plywood",
+      "Birch plywood"
+    ],
+    "defaultWarranty": "2-year workmanship",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_13",
+    "name": "Marin Timber Studio",
+    "specialty": [
+      "pantry",
+      "office",
+      "laundry",
+      "bathroom"
+    ],
+    "rating": 4.23,
+    "reviews": 155,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "city": "Redwood City",
+    "state": "CA",
+    "responseTime": "< 8 hrs",
+    "capacity": "limited",
+    "avatar": "MT",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=MarinTimberStudio&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 231,
+    "avgLeadTime": "5–7 weeks",
+    "yearsInBusiness": 14,
+    "materials": [
+      "White oak solid",
+      "European plywood",
+      "Melamine with oak edge banding"
+    ],
+    "defaultWarranty": "Lifetime structural",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_14",
+    "name": "Peninsula Panel Co.",
+    "specialty": [
+      "wardrobe",
+      "kitchen",
+      "custom"
+    ],
+    "rating": 4.7,
+    "reviews": 82,
+    "location": "Fremont, CA",
+    "zip": "94538",
+    "city": "Fremont",
+    "state": "CA",
+    "responseTime": "< 2 hrs",
+    "capacity": "limited",
+    "avatar": "PP",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=PeninsulaPanelCo.&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 94,
+    "avgLeadTime": "4–6 weeks",
+    "yearsInBusiness": 18,
+    "materials": [
+      "White oak veneer",
+      "Lacquered MDF",
+      "Birch plywood"
+    ],
+    "defaultWarranty": "5-year craftsmanship",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_15",
+    "name": "East Bay Built-ins",
+    "specialty": [
+      "wardrobe",
+      "office"
+    ],
+    "rating": 4.58,
+    "reviews": 152,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "city": "Redwood City",
+    "state": "CA",
+    "responseTime": "< 4 hrs",
+    "capacity": "available",
+    "avatar": "EB",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=EastBayBuilt-ins&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 151,
+    "avgLeadTime": "7–9 weeks",
+    "yearsInBusiness": 3,
+    "materials": [
+      "Paint-grade maple",
+      "European plywood",
+      "White oak solid"
+    ],
+    "defaultWarranty": "Lifetime structural",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_16",
+    "name": "Sonoma Woodcraft",
+    "specialty": [
+      "wardrobe",
+      "bathroom"
+    ],
+    "rating": 4.26,
+    "reviews": 126,
+    "location": "Petaluma, CA",
+    "zip": "94952",
+    "city": "Petaluma",
+    "state": "CA",
+    "responseTime": "< 6 hrs",
+    "capacity": "available",
+    "avatar": "SW",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=SonomaWoodcraft&backgroundColor=f5f5f4",
+    "verified": false,
+    "completedJobs": 115,
+    "avgLeadTime": "8–10 weeks",
+    "yearsInBusiness": 15,
+    "materials": [
+      "Walnut veneer on plywood",
+      "Melamine with oak edge banding",
+      "Solid walnut"
+    ],
+    "defaultWarranty": "10-year limited",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_17",
+    "name": "Presidio Millworks",
+    "specialty": [
+      "laundry",
+      "wardrobe"
+    ],
+    "rating": 4.27,
+    "reviews": 184,
+    "location": "Daly City, CA",
+    "zip": "94015",
+    "city": "Daly City",
+    "state": "CA",
+    "responseTime": "< 12 hrs",
+    "capacity": "available",
+    "avatar": "PM",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=PresidioMillworks&backgroundColor=f5f5f4",
+    "verified": false,
+    "completedJobs": 353,
+    "avgLeadTime": "8–10 weeks",
+    "yearsInBusiness": 18,
+    "materials": [
+      "Solid walnut",
+      "Paint-grade maple",
+      "Birch plywood"
+    ],
+    "defaultWarranty": "Lifetime structural",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_18",
+    "name": "Summit Cabinet Atelier",
+    "specialty": [
+      "bathroom",
+      "custom"
+    ],
+    "rating": 4.29,
+    "reviews": 59,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "city": "Palo Alto",
+    "state": "CA",
+    "responseTime": "< 8 hrs",
+    "capacity": "available",
+    "avatar": "SC",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=SummitCabinetAtelier&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 347,
+    "avgLeadTime": "6–8 weeks",
+    "yearsInBusiness": 24,
+    "materials": [
+      "White oak solid",
+      "European plywood",
+      "Walnut veneer on plywood"
+    ],
+    "defaultWarranty": "7-year structural",
+    "pendingApproval": true
+  },
+  {
+    "id": "vend_19",
+    "name": "Coastal Grain Co.",
+    "specialty": [
+      "office",
+      "bathroom",
+      "pantry",
+      "kitchen"
+    ],
+    "rating": 4.65,
+    "reviews": 190,
+    "location": "Sacramento, CA",
+    "zip": "95814",
+    "city": "Sacramento",
+    "state": "CA",
+    "responseTime": "< 4 hrs",
+    "capacity": "available",
+    "avatar": "CG",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=CoastalGrainCo.&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 351,
+    "avgLeadTime": "6–8 weeks",
+    "yearsInBusiness": 34,
+    "materials": [
+      "White oak solid",
+      "White oak veneer"
+    ],
+    "defaultWarranty": "10-year limited",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_20",
+    "name": "Valley Veneer Lab",
+    "specialty": [
+      "laundry",
+      "kitchen"
+    ],
+    "rating": 4.7,
+    "reviews": 226,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "city": "Walnut Creek",
+    "state": "CA",
+    "responseTime": "< 3 hrs",
+    "capacity": "full",
+    "avatar": "VV",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=ValleyVeneerLab&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 346,
+    "avgLeadTime": "7–9 weeks",
+    "yearsInBusiness": 12,
+    "materials": [
+      "Solid walnut",
+      "White oak veneer",
+      "Lacquered MDF"
+    ],
+    "defaultWarranty": "2-year workmanship",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_21",
+    "name": "Twin Peaks Joinery",
+    "specialty": [
+      "office",
+      "laundry",
+      "bathroom"
+    ],
+    "rating": 4.46,
+    "reviews": 219,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "city": "Alameda",
+    "state": "CA",
+    "responseTime": "< 6 hrs",
+    "capacity": "available",
+    "avatar": "TP",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=TwinPeaksJoinery&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 297,
+    "avgLeadTime": "6–8 weeks",
+    "yearsInBusiness": 27,
+    "materials": [
+      "Lacquered MDF",
+      "Walnut veneer on plywood",
+      "Paint-grade maple"
+    ],
+    "defaultWarranty": "Lifetime structural",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_22",
+    "name": "Harborline Cabinets",
+    "specialty": [
+      "kitchen",
+      "laundry",
+      "pantry"
+    ],
+    "rating": 4.99,
+    "reviews": 216,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "city": "Palo Alto",
+    "state": "CA",
+    "responseTime": "< 12 hrs",
+    "capacity": "limited",
+    "avatar": "HC",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=HarborlineCabinets&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 150,
+    "avgLeadTime": "8–10 weeks",
+    "yearsInBusiness": 21,
+    "materials": [
+      "Lacquered MDF",
+      "Melamine with oak edge banding"
+    ],
+    "defaultWarranty": "3-year limited",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_23",
+    "name": "Arc & Grain Studio",
+    "specialty": [
+      "custom",
+      "laundry",
+      "kitchen"
+    ],
+    "rating": 4.64,
+    "reviews": 235,
+    "location": "Napa, CA",
+    "zip": "94558",
+    "city": "Napa",
+    "state": "CA",
+    "responseTime": "< 2 hrs",
+    "capacity": "limited",
+    "avatar": "AG",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Arc%26GrainStudio&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 78,
+    "avgLeadTime": "4–6 weeks",
+    "yearsInBusiness": 10,
+    "materials": [
+      "White oak veneer",
+      "Melamine with oak edge banding"
+    ],
+    "defaultWarranty": "5-year craftsmanship",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_24",
+    "name": "Nimbus Woodworks",
+    "specialty": [
+      "custom",
+      "pantry"
+    ],
+    "rating": 4.99,
+    "reviews": 147,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "city": "San Francisco",
+    "state": "CA",
+    "responseTime": "< 8 hrs",
+    "capacity": "limited",
+    "avatar": "NW",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=NimbusWoodworks&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 62,
+    "avgLeadTime": "6–8 weeks",
+    "yearsInBusiness": 11,
+    "materials": [
+      "Walnut veneer on plywood",
+      "White oak veneer"
+    ],
+    "defaultWarranty": "7-year structural",
+    "pendingApproval": false
+  },
+  {
+    "id": "vend_25",
+    "name": "Forge & Finish Co.",
+    "specialty": [
+      "wardrobe",
+      "laundry",
+      "pantry",
+      "custom"
+    ],
+    "rating": 4.47,
+    "reviews": 52,
+    "location": "Petaluma, CA",
+    "zip": "94952",
+    "city": "Petaluma",
+    "state": "CA",
+    "responseTime": "< 6 hrs",
+    "capacity": "available",
+    "avatar": "FF",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Forge%26FinishCo.&backgroundColor=f5f5f4",
+    "verified": true,
+    "completedJobs": 410,
+    "avgLeadTime": "5–7 weeks",
+    "yearsInBusiness": 16,
+    "materials": [
+      "Paint-grade maple",
+      "Paint-grade MDF",
+      "Lacquered MDF"
+    ],
+    "defaultWarranty": "2-year workmanship",
+    "pendingApproval": false
+  }
+]

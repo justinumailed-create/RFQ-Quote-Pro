@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-08-06T18:04:12.935Z",
+  "counts": {
+    "vendors": 25,
+    "customers": 20,
+    "rfqs": 100,
+    "quotes": 200,
+    "messages": 24,
+    "appointments": 12,
+    "complaints": 15,
+    "activity": 20
+  },
+  "currentCustomerId": "cust_01",
+  "currentVendorId": "vend_01"
+}

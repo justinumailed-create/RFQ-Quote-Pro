@@ -1,0 +1,129 @@
+{
+  "cabinetTypes": [
+    {
+      "id": "kitchen",
+      "label": "Kitchen",
+      "description": "Perimeter, islands, and pantry towers",
+      "icon": "ChefHat"
+    },
+    {
+      "id": "bathroom",
+      "label": "Bathroom",
+      "description": "Vanities, linen, and medicine cabinets",
+      "icon": "Bath"
+    },
+    {
+      "id": "wardrobe",
+      "label": "Wardrobe",
+      "description": "Closets, dressing rooms, and storage",
+      "icon": "Shirt"
+    },
+    {
+      "id": "pantry",
+      "label": "Pantry",
+      "description": "Pull-outs, tall storage, and organizers",
+      "icon": "Package"
+    },
+    {
+      "id": "laundry",
+      "label": "Laundry",
+      "description": "Utility cabinets and mudroom benches",
+      "icon": "Droplets"
+    },
+    {
+      "id": "office",
+      "label": "Office",
+      "description": "Desks, shelving, and media walls",
+      "icon": "Briefcase"
+    },
+    {
+      "id": "custom",
+      "label": "Custom",
+      "description": "Anything bespoke beyond standard rooms",
+      "icon": "Sparkles"
+    }
+  ],
+  "finishes": [
+    {
+      "id": "matte_paint",
+      "label": "Matte Paint",
+      "description": "Soft, non-reflective catalyzed paint"
+    },
+    {
+      "id": "satin_paint",
+      "label": "Satin Paint",
+      "description": "Subtle sheen, durable and wipeable"
+    },
+    {
+      "id": "wood_veneer",
+      "label": "Wood Veneer",
+      "description": "Natural grain with premium face veneers"
+    },
+    {
+      "id": "laminate",
+      "label": "Laminate",
+      "description": "Durable, cost-effective surfaces"
+    },
+    {
+      "id": "high_gloss",
+      "label": "High Gloss",
+      "description": "Mirror-like lacquer finish"
+    },
+    {
+      "id": "stained_wood",
+      "label": "Stained Wood",
+      "description": "Solid or veneer with stain + seal"
+    }
+  ],
+  "materials": [
+    "Paint-grade maple",
+    "Paint-grade MDF",
+    "Walnut veneer on plywood",
+    "White oak veneer",
+    "White oak solid",
+    "Melamine with oak edge banding",
+    "Lacquered MDF",
+    "Birch plywood",
+    "Solid walnut",
+    "European plywood"
+  ],
+  "styles": [
+    "Contemporary flat-panel",
+    "Shaker",
+    "Minimal handleless",
+    "Mid-century",
+    "Transitional",
+    "European contemporary",
+    "Scandinavian",
+    "Coastal traditional"
+  ],
+  "timelines": [
+    "ASAP (rush)",
+    "3–4 weeks",
+    "5–6 weeks",
+    "7–8 weeks",
+    "9–12 weeks",
+    "Flexible",
+    "Urgent"
+  ],
+  "warranties": [
+    "1-year limited",
+    "2-year workmanship",
+    "3-year limited",
+    "5-year craftsmanship",
+    "7-year structural",
+    "10-year limited",
+    "Lifetime structural"
+  ],
+  "platformStats": {
+    "totalRfqs": 100,
+    "activeQuotes": 132,
+    "vendorsOnline": 23,
+    "avgResponseHours": 5.2,
+    "monthlyVolume": 481000,
+    "conversionRate": 8.5,
+    "homeowners": 20,
+    "vendors": 25,
+    "quotes": 200
+  }
+}

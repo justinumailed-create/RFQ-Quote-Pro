@@ -1,0 +1,4277 @@
+[
+  {
+    "id": "rfq_1001",
+    "title": "Desk Wall Cabinetry",
+    "customerId": "cust_02",
+    "status": "quoting",
+    "cabinetType": "office",
+    "rooms": [
+      "Desk"
+    ],
+    "finish": "stained_wood",
+    "material": "European plywood",
+    "style": "Shaker",
+    "budgetMin": 40000,
+    "budgetMax": 47000,
+    "timeline": "5–6 weeks",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 30,
+      "height": 93,
+      "depth": 16,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 93,
+      "island": false
+    },
+    "createdAt": "2026-06-25T19:55:46.054Z",
+    "updatedAt": "2026-07-21T19:55:46.054Z",
+    "quotesReceived": 4,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "distanceKm": 34,
+    "images": [
+      {
+        "id": "rfq_1001_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1001a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1002",
+    "title": "Wardrobe Built-ins",
+    "customerId": "cust_12",
+    "status": "quoting",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Wardrobe"
+    ],
+    "finish": "satin_paint",
+    "material": "European plywood",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 37000,
+    "budgetMax": 39000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 108,
+      "height": 86,
+      "depth": 13,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 86,
+      "island": false
+    },
+    "createdAt": "2026-03-11T01:28:26.213Z",
+    "updatedAt": "2026-04-03T01:28:26.213Z",
+    "quotesReceived": 2,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 28,
+    "images": [
+      {
+        "id": "rfq_1002_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1002a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1003",
+    "title": "Feature Wall Cabinets",
+    "customerId": "cust_15",
+    "status": "quoting",
+    "cabinetType": "custom",
+    "rooms": [
+      "Feature"
+    ],
+    "finish": "high_gloss",
+    "material": "Melamine with oak edge banding",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 26000,
+    "budgetMax": 28000,
+    "timeline": "7–8 weeks",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 36,
+      "height": 94,
+      "depth": 28,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 94,
+      "island": false
+    },
+    "createdAt": "2025-11-10T03:47:45.497Z",
+    "updatedAt": "2025-12-07T03:47:45.497Z",
+    "quotesReceived": 4,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 39,
+    "images": [
+      {
+        "id": "rfq_1003_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1003a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1003_img2",
+        "name": "custom-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1003b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1004",
+    "title": "Walk-in Closet System",
+    "customerId": "cust_17",
+    "status": "cancelled",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Walk-in"
+    ],
+    "finish": "matte_paint",
+    "material": "Solid walnut",
+    "style": "Coastal traditional",
+    "budgetMin": 13000,
+    "budgetMax": 25000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 129,
+      "height": 104,
+      "depth": 12,
+      "unit": "in",
+      "linearFeet": 11,
+      "wallHeight": 104,
+      "island": false
+    },
+    "createdAt": "2025-11-12T11:17:32.572Z",
+    "updatedAt": "2025-11-19T11:17:32.572Z",
+    "quotesReceived": 0,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "distanceKm": 57,
+    "images": [
+      {
+        "id": "rfq_1004_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1004a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1004_img2",
+        "name": "wardrobe-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1004b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1005",
+    "title": "Island Kitchen Package",
+    "customerId": "cust_15",
+    "status": "quoting",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "satin_paint",
+    "material": "Solid walnut",
+    "style": "Transitional",
+    "budgetMin": 31000,
+    "budgetMax": 48000,
+    "timeline": "Urgent",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 80,
+      "height": 108,
+      "depth": 16,
+      "unit": "in",
+      "linearFeet": 7,
+      "wallHeight": 108,
+      "island": true
+    },
+    "createdAt": "2026-02-09T15:10:43.135Z",
+    "updatedAt": "2026-03-19T15:10:43.135Z",
+    "quotesReceived": 5,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 59,
+    "images": [
+      {
+        "id": "rfq_1005_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1005a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1006",
+    "title": "Laundry + Mudroom Cabinets",
+    "customerId": "cust_18",
+    "status": "quoting",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Laundry"
+    ],
+    "finish": "satin_paint",
+    "material": "Birch plywood",
+    "style": "Coastal traditional",
+    "budgetMin": 18000,
+    "budgetMax": 23000,
+    "timeline": "7–8 weeks",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 155,
+      "height": 101,
+      "depth": 20,
+      "unit": "in",
+      "linearFeet": 13,
+      "wallHeight": 101,
+      "island": false
+    },
+    "createdAt": "2026-02-25T00:23:10.595Z",
+    "updatedAt": "2026-03-09T00:23:10.595Z",
+    "quotesReceived": 3,
+    "location": "Daly City, CA",
+    "zip": "94015",
+    "distanceKm": 20,
+    "images": [
+      {
+        "id": "rfq_1006_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1006a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1007",
+    "title": "Pull-out Pantry System #7",
+    "customerId": "cust_19",
+    "status": "submitted",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "matte_paint",
+    "material": "Paint-grade maple",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 30000,
+    "budgetMax": 38000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 56,
+      "height": 102,
+      "depth": 16,
+      "unit": "in",
+      "linearFeet": 5,
+      "wallHeight": 102,
+      "island": false
+    },
+    "createdAt": "2026-02-07T18:56:08.051Z",
+    "updatedAt": "2026-03-17T18:56:08.051Z",
+    "quotesReceived": 2,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "distanceKm": 13,
+    "images": [
+      {
+        "id": "rfq_1007_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1007a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1007_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1007b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1008",
+    "title": "Desk Wall Cabinetry",
+    "customerId": "cust_02",
+    "status": "draft",
+    "cabinetType": "office",
+    "rooms": [
+      "Desk"
+    ],
+    "finish": "high_gloss",
+    "material": "Walnut veneer on plywood",
+    "style": "Mid-century",
+    "budgetMin": 28000,
+    "budgetMax": 41000,
+    "timeline": "Urgent",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 58,
+      "height": 104,
+      "depth": 20,
+      "unit": "in",
+      "linearFeet": 5,
+      "wallHeight": 104,
+      "island": false
+    },
+    "createdAt": "2026-03-18T01:51:43.512Z",
+    "updatedAt": "2026-03-28T01:51:43.512Z",
+    "quotesReceived": 0,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "distanceKm": 35,
+    "images": [
+      {
+        "id": "rfq_1008_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1008a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1008_img2",
+        "name": "office-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1008b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1009",
+    "title": "Modern Walnut Kitchen",
+    "customerId": "cust_06",
+    "status": "completed",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "laminate",
+    "material": "Walnut veneer on plywood",
+    "style": "Coastal traditional",
+    "budgetMin": 6000,
+    "budgetMax": 13000,
+    "timeline": "9–12 weeks",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 44,
+      "height": 105,
+      "depth": 26,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 105,
+      "island": true
+    },
+    "createdAt": "2025-12-08T04:19:22.328Z",
+    "updatedAt": "2026-01-12T04:19:22.328Z",
+    "quotesReceived": 2,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 55,
+    "images": [
+      {
+        "id": "rfq_1009_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1009a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1009_img2",
+        "name": "kitchen-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1009b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_17"
+  },
+  {
+    "id": "rfq_1010",
+    "title": "Bath Vanity Pair",
+    "customerId": "cust_06",
+    "status": "completed",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Bath"
+    ],
+    "finish": "high_gloss",
+    "material": "Paint-grade MDF",
+    "style": "European contemporary",
+    "budgetMin": 17000,
+    "budgetMax": 21000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 140,
+      "height": 36,
+      "depth": 22,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 36,
+      "island": false
+    },
+    "createdAt": "2026-06-05T13:23:01.568Z",
+    "updatedAt": "2026-06-22T13:23:01.568Z",
+    "quotesReceived": 4,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 12,
+    "images": [
+      {
+        "id": "rfq_1010_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1010a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1010_img2",
+        "name": "bathroom-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1010b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_04"
+  },
+  {
+    "id": "rfq_1011",
+    "title": "Dressing Room Cabinets",
+    "customerId": "cust_20",
+    "status": "quoted",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Dressing"
+    ],
+    "finish": "high_gloss",
+    "material": "Paint-grade maple",
+    "style": "Mid-century",
+    "budgetMin": 38000,
+    "budgetMax": 48000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 24,
+      "height": 92,
+      "depth": 17,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 92,
+      "island": false
+    },
+    "createdAt": "2026-08-03T19:20:08.898Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "quotesReceived": 3,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 63,
+    "images": [
+      {
+        "id": "rfq_1011_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1011a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1012",
+    "title": "Home Office Built-ins",
+    "customerId": "cust_07",
+    "status": "awarded",
+    "cabinetType": "office",
+    "rooms": [
+      "Home"
+    ],
+    "finish": "stained_wood",
+    "material": "Paint-grade MDF",
+    "style": "European contemporary",
+    "budgetMin": 7000,
+    "budgetMax": 21000,
+    "timeline": "7–8 weeks",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 153,
+      "height": 87,
+      "depth": 12,
+      "unit": "in",
+      "linearFeet": 13,
+      "wallHeight": 87,
+      "island": false
+    },
+    "createdAt": "2026-06-27T06:31:57.793Z",
+    "updatedAt": "2026-07-12T06:31:57.793Z",
+    "quotesReceived": 1,
+    "location": "Petaluma, CA",
+    "zip": "94952",
+    "distanceKm": 51,
+    "images": [
+      {
+        "id": "rfq_1012_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1012a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1012_img2",
+        "name": "office-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1012b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_10"
+  },
+  {
+    "id": "rfq_1013",
+    "title": "Pull-out Pantry System",
+    "customerId": "cust_03",
+    "status": "quoting",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "high_gloss",
+    "material": "Paint-grade MDF",
+    "style": "European contemporary",
+    "budgetMin": 8000,
+    "budgetMax": 19000,
+    "timeline": "Urgent",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 103,
+      "height": 102,
+      "depth": 15,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 102,
+      "island": false
+    },
+    "createdAt": "2026-03-26T04:47:19.760Z",
+    "updatedAt": "2026-04-13T04:47:19.760Z",
+    "quotesReceived": 1,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 35,
+    "images": [
+      {
+        "id": "rfq_1013_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1013a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1013_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1013b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1014",
+    "title": "Pantry Conversion #14",
+    "customerId": "cust_08",
+    "status": "quoted",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pantry"
+    ],
+    "finish": "matte_paint",
+    "material": "White oak veneer",
+    "style": "Minimal handleless",
+    "budgetMin": 17000,
+    "budgetMax": 30000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 145,
+      "height": 89,
+      "depth": 27,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 89,
+      "island": false
+    },
+    "createdAt": "2026-01-24T05:39:25.727Z",
+    "updatedAt": "2026-02-19T05:39:25.727Z",
+    "quotesReceived": 0,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 62,
+    "images": [
+      {
+        "id": "rfq_1014_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1014a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1014_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1014b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1015",
+    "title": "Guest Bath Vanity",
+    "customerId": "cust_18",
+    "status": "completed",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Guest"
+    ],
+    "finish": "wood_veneer",
+    "material": "Melamine with oak edge banding",
+    "style": "European contemporary",
+    "budgetMin": 30000,
+    "budgetMax": 47000,
+    "timeline": "Urgent",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 118,
+      "height": 32,
+      "depth": 28,
+      "unit": "in",
+      "linearFeet": 10,
+      "wallHeight": 32,
+      "island": false
+    },
+    "createdAt": "2026-02-27T00:09:38.230Z",
+    "updatedAt": "2026-03-10T00:09:38.230Z",
+    "quotesReceived": 1,
+    "location": "Daly City, CA",
+    "zip": "94015",
+    "distanceKm": 22,
+    "images": [
+      {
+        "id": "rfq_1015_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1015a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1016",
+    "title": "Primary Bath Vanities",
+    "customerId": "cust_01",
+    "status": "awarded",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Primary"
+    ],
+    "finish": "satin_paint",
+    "material": "Birch plywood",
+    "style": "Transitional",
+    "budgetMin": 5000,
+    "budgetMax": 14000,
+    "timeline": "3–4 weeks",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 31,
+      "height": 32,
+      "depth": 19,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 32,
+      "island": false
+    },
+    "createdAt": "2026-05-26T20:38:24.973Z",
+    "updatedAt": "2026-06-21T20:38:24.973Z",
+    "quotesReceived": 1,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 64,
+    "images": [
+      {
+        "id": "rfq_1016_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1016a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1016_img2",
+        "name": "bathroom-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1016b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1017",
+    "title": "Bespoke Built-ins",
+    "customerId": "cust_13",
+    "status": "in_production",
+    "cabinetType": "custom",
+    "rooms": [
+      "Bespoke"
+    ],
+    "finish": "high_gloss",
+    "material": "Lacquered MDF",
+    "style": "Mid-century",
+    "budgetMin": 19000,
+    "budgetMax": 26000,
+    "timeline": "Urgent",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 146,
+      "height": 85,
+      "depth": 21,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 85,
+      "island": false
+    },
+    "createdAt": "2026-02-05T17:59:10.478Z",
+    "updatedAt": "2026-02-27T17:59:10.478Z",
+    "quotesReceived": 3,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 32,
+    "images": [
+      {
+        "id": "rfq_1017_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1017a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1018",
+    "title": "Wardrobe Built-ins",
+    "customerId": "cust_14",
+    "status": "quoted",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Wardrobe"
+    ],
+    "finish": "satin_paint",
+    "material": "White oak solid",
+    "style": "Shaker",
+    "budgetMin": 28000,
+    "budgetMax": 40000,
+    "timeline": "9–12 weeks",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 46,
+      "height": 89,
+      "depth": 19,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 89,
+      "island": false
+    },
+    "createdAt": "2026-02-15T00:01:16.796Z",
+    "updatedAt": "2026-03-03T00:01:16.796Z",
+    "quotesReceived": 0,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 4,
+    "images": [
+      {
+        "id": "rfq_1018_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1018a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1018_img2",
+        "name": "wardrobe-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1018b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1019",
+    "title": "Laundry + Mudroom Cabinets",
+    "customerId": "cust_04",
+    "status": "quoting",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Laundry"
+    ],
+    "finish": "wood_veneer",
+    "material": "Melamine with oak edge banding",
+    "style": "European contemporary",
+    "budgetMin": 27000,
+    "budgetMax": 35000,
+    "timeline": "3–4 weeks",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 138,
+      "height": 87,
+      "depth": 13,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 87,
+      "island": false
+    },
+    "createdAt": "2025-12-30T18:44:03.573Z",
+    "updatedAt": "2026-02-01T18:44:03.573Z",
+    "quotesReceived": 3,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "distanceKm": 52,
+    "images": [
+      {
+        "id": "rfq_1019_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1019a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1020",
+    "title": "Mudroom Bench Cabinets",
+    "customerId": "cust_04",
+    "status": "in_production",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Mudroom"
+    ],
+    "finish": "satin_paint",
+    "material": "Walnut veneer on plywood",
+    "style": "Minimal handleless",
+    "budgetMin": 28000,
+    "budgetMax": 35000,
+    "timeline": "9–12 weeks",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 46,
+      "height": 91,
+      "depth": 21,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 91,
+      "island": false
+    },
+    "createdAt": "2025-12-22T02:03:30.720Z",
+    "updatedAt": "2026-01-28T02:03:30.720Z",
+    "quotesReceived": 3,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "distanceKm": 55,
+    "images": [
+      {
+        "id": "rfq_1020_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1020a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ],
+    "awardedVendorId": "vend_21"
+  },
+  {
+    "id": "rfq_1021",
+    "title": "Utility Room Storage #21",
+    "customerId": "cust_05",
+    "status": "completed",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Utility"
+    ],
+    "finish": "stained_wood",
+    "material": "Paint-grade maple",
+    "style": "European contemporary",
+    "budgetMin": 14000,
+    "budgetMax": 22000,
+    "timeline": "3–4 weeks",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 58,
+      "height": 103,
+      "depth": 28,
+      "unit": "in",
+      "linearFeet": 5,
+      "wallHeight": 103,
+      "island": false
+    },
+    "createdAt": "2026-08-05T23:08:21.717Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "quotesReceived": 3,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 46,
+    "images": [
+      {
+        "id": "rfq_1021_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1021a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1021_img2",
+        "name": "laundry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1021b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1022",
+    "title": "Mudroom Bench Cabinets",
+    "customerId": "cust_13",
+    "status": "completed",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Mudroom"
+    ],
+    "finish": "laminate",
+    "material": "Birch plywood",
+    "style": "Scandinavian",
+    "budgetMin": 37000,
+    "budgetMax": 44000,
+    "timeline": "Flexible",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 36,
+      "height": 86,
+      "depth": 26,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 86,
+      "island": false
+    },
+    "createdAt": "2026-05-23T10:46:19.428Z",
+    "updatedAt": "2026-06-08T10:46:19.428Z",
+    "quotesReceived": 1,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 46,
+    "images": [
+      {
+        "id": "rfq_1022_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1022a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1022_img2",
+        "name": "laundry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1022b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1023",
+    "title": "Modern Walnut Kitchen",
+    "customerId": "cust_09",
+    "status": "quoting",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "wood_veneer",
+    "material": "Solid walnut",
+    "style": "European contemporary",
+    "budgetMin": 27000,
+    "budgetMax": 38000,
+    "timeline": "5–6 weeks",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 172,
+      "height": 93,
+      "depth": 26,
+      "unit": "in",
+      "linearFeet": 14,
+      "wallHeight": 93,
+      "island": false
+    },
+    "createdAt": "2026-03-16T16:57:18.019Z",
+    "updatedAt": "2026-04-09T16:57:18.019Z",
+    "quotesReceived": 3,
+    "location": "Fremont, CA",
+    "zip": "94538",
+    "distanceKm": 26,
+    "images": [
+      {
+        "id": "rfq_1023_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1023a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1023_img2",
+        "name": "kitchen-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1023b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1024",
+    "title": "Home Office Built-ins",
+    "customerId": "cust_07",
+    "status": "quoting",
+    "cabinetType": "office",
+    "rooms": [
+      "Home"
+    ],
+    "finish": "matte_paint",
+    "material": "European plywood",
+    "style": "Minimal handleless",
+    "budgetMin": 15000,
+    "budgetMax": 21000,
+    "timeline": "9–12 weeks",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 169,
+      "height": 88,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 14,
+      "wallHeight": 88,
+      "island": false
+    },
+    "createdAt": "2026-06-06T07:32:13.069Z",
+    "updatedAt": "2026-07-15T07:32:13.069Z",
+    "quotesReceived": 5,
+    "location": "Petaluma, CA",
+    "zip": "94952",
+    "distanceKm": 27,
+    "images": [
+      {
+        "id": "rfq_1024_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1024a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1024_img2",
+        "name": "office-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1024b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1025",
+    "title": "Laundry + Mudroom Cabinets",
+    "customerId": "cust_06",
+    "status": "awarded",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Laundry"
+    ],
+    "finish": "satin_paint",
+    "material": "Solid walnut",
+    "style": "Mid-century",
+    "budgetMin": 18000,
+    "budgetMax": 28000,
+    "timeline": "Urgent",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 92,
+      "height": 97,
+      "depth": 18,
+      "unit": "in",
+      "linearFeet": 8,
+      "wallHeight": 97,
+      "island": false
+    },
+    "createdAt": "2026-01-03T19:14:38.494Z",
+    "updatedAt": "2026-02-09T19:14:38.494Z",
+    "quotesReceived": 2,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 58,
+    "images": [
+      {
+        "id": "rfq_1025_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1025a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ],
+    "awardedVendorId": "vend_20"
+  },
+  {
+    "id": "rfq_1026",
+    "title": "Desk Wall Cabinetry",
+    "customerId": "cust_17",
+    "status": "completed",
+    "cabinetType": "office",
+    "rooms": [
+      "Desk"
+    ],
+    "finish": "satin_paint",
+    "material": "European plywood",
+    "style": "European contemporary",
+    "budgetMin": 26000,
+    "budgetMax": 36000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 111,
+      "height": 96,
+      "depth": 26,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 96,
+      "island": false
+    },
+    "createdAt": "2026-02-09T05:52:18.473Z",
+    "updatedAt": "2026-03-21T05:52:18.473Z",
+    "quotesReceived": 4,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "distanceKm": 22,
+    "images": [
+      {
+        "id": "rfq_1026_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1026a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1026_img2",
+        "name": "office-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1026b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_11"
+  },
+  {
+    "id": "rfq_1027",
+    "title": "Walk-in Closet System",
+    "customerId": "cust_04",
+    "status": "quoted",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Walk-in"
+    ],
+    "finish": "wood_veneer",
+    "material": "Walnut veneer on plywood",
+    "style": "Mid-century",
+    "budgetMin": 20000,
+    "budgetMax": 26000,
+    "timeline": "9–12 weeks",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 126,
+      "height": 106,
+      "depth": 22,
+      "unit": "in",
+      "linearFeet": 11,
+      "wallHeight": 106,
+      "island": false
+    },
+    "createdAt": "2026-05-24T22:01:38.820Z",
+    "updatedAt": "2026-06-25T22:01:38.820Z",
+    "quotesReceived": 3,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "distanceKm": 20,
+    "images": [
+      {
+        "id": "rfq_1027_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1027a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1028",
+    "title": "Feature Wall Cabinets #28",
+    "customerId": "cust_01",
+    "status": "awarded",
+    "cabinetType": "custom",
+    "rooms": [
+      "Feature"
+    ],
+    "finish": "stained_wood",
+    "material": "Paint-grade MDF",
+    "style": "Coastal traditional",
+    "budgetMin": 10000,
+    "budgetMax": 18000,
+    "timeline": "9–12 weeks",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 78,
+      "height": 93,
+      "depth": 18,
+      "unit": "in",
+      "linearFeet": 7,
+      "wallHeight": 93,
+      "island": false
+    },
+    "createdAt": "2025-11-23T10:07:25.002Z",
+    "updatedAt": "2025-12-06T10:07:25.002Z",
+    "quotesReceived": 1,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 22,
+    "images": [
+      {
+        "id": "rfq_1028_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1028a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1029",
+    "title": "Feature Wall Cabinets",
+    "customerId": "cust_18",
+    "status": "awarded",
+    "cabinetType": "custom",
+    "rooms": [
+      "Feature"
+    ],
+    "finish": "matte_paint",
+    "material": "White oak veneer",
+    "style": "European contemporary",
+    "budgetMin": 43000,
+    "budgetMax": 60000,
+    "timeline": "3–4 weeks",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 46,
+      "height": 103,
+      "depth": 28,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 103,
+      "island": false
+    },
+    "createdAt": "2026-04-04T12:10:49.641Z",
+    "updatedAt": "2026-04-16T12:10:49.641Z",
+    "quotesReceived": 3,
+    "location": "Daly City, CA",
+    "zip": "94015",
+    "distanceKm": 14,
+    "images": [
+      {
+        "id": "rfq_1029_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1029a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ],
+    "awardedVendorId": "vend_09"
+  },
+  {
+    "id": "rfq_1030",
+    "title": "Bespoke Built-ins",
+    "customerId": "cust_08",
+    "status": "quoted",
+    "cabinetType": "custom",
+    "rooms": [
+      "Bespoke"
+    ],
+    "finish": "matte_paint",
+    "material": "Birch plywood",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 15000,
+    "budgetMax": 30000,
+    "timeline": "5–6 weeks",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 40,
+      "height": 85,
+      "depth": 28,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 85,
+      "island": false
+    },
+    "createdAt": "2026-01-28T08:44:44.305Z",
+    "updatedAt": "2026-02-23T08:44:44.305Z",
+    "quotesReceived": 1,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 45,
+    "images": [
+      {
+        "id": "rfq_1030_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1030a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1031",
+    "title": "Kitchen Remodel",
+    "customerId": "cust_03",
+    "status": "submitted",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "satin_paint",
+    "material": "Lacquered MDF",
+    "style": "Minimal handleless",
+    "budgetMin": 28000,
+    "budgetMax": 44000,
+    "timeline": "7–8 weeks",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 50,
+      "height": 107,
+      "depth": 18,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 107,
+      "island": false
+    },
+    "createdAt": "2026-05-12T14:13:26.884Z",
+    "updatedAt": "2026-05-22T14:13:26.884Z",
+    "quotesReceived": 2,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 26,
+    "images": [
+      {
+        "id": "rfq_1031_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1031a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1032",
+    "title": "Guest Bath Vanity",
+    "customerId": "cust_05",
+    "status": "submitted",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Guest"
+    ],
+    "finish": "wood_veneer",
+    "material": "Lacquered MDF",
+    "style": "Mid-century",
+    "budgetMin": 40000,
+    "budgetMax": 51000,
+    "timeline": "7–8 weeks",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 81,
+      "height": 32,
+      "depth": 28,
+      "unit": "in",
+      "linearFeet": 7,
+      "wallHeight": 32,
+      "island": false
+    },
+    "createdAt": "2026-05-05T22:12:56.487Z",
+    "updatedAt": "2026-05-14T22:12:56.487Z",
+    "quotesReceived": 1,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 42,
+    "images": [
+      {
+        "id": "rfq_1032_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1032a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1033",
+    "title": "Custom Millwork Package",
+    "customerId": "cust_05",
+    "status": "quoting",
+    "cabinetType": "custom",
+    "rooms": [
+      "Custom"
+    ],
+    "finish": "laminate",
+    "material": "Birch plywood",
+    "style": "Transitional",
+    "budgetMin": 9000,
+    "budgetMax": 16000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 86,
+      "height": 87,
+      "depth": 14,
+      "unit": "in",
+      "linearFeet": 7,
+      "wallHeight": 87,
+      "island": false
+    },
+    "createdAt": "2026-04-24T03:45:15.409Z",
+    "updatedAt": "2026-05-12T03:45:15.409Z",
+    "quotesReceived": 3,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 47,
+    "images": [
+      {
+        "id": "rfq_1033_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1033a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1034",
+    "title": "Custom Millwork Package",
+    "customerId": "cust_19",
+    "status": "draft",
+    "cabinetType": "custom",
+    "rooms": [
+      "Custom"
+    ],
+    "finish": "laminate",
+    "material": "Melamine with oak edge banding",
+    "style": "Mid-century",
+    "budgetMin": 21000,
+    "budgetMax": 30000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 128,
+      "height": 89,
+      "depth": 23,
+      "unit": "in",
+      "linearFeet": 11,
+      "wallHeight": 89,
+      "island": false
+    },
+    "createdAt": "2026-01-21T13:13:32.023Z",
+    "updatedAt": "2026-02-05T13:13:32.023Z",
+    "quotesReceived": 0,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "distanceKm": 33,
+    "images": [
+      {
+        "id": "rfq_1034_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1034a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1034_img2",
+        "name": "custom-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1034b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1035",
+    "title": "Pantry Conversion #35",
+    "customerId": "cust_14",
+    "status": "in_production",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pantry"
+    ],
+    "finish": "high_gloss",
+    "material": "White oak veneer",
+    "style": "Mid-century",
+    "budgetMin": 25000,
+    "budgetMax": 38000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 174,
+      "height": 98,
+      "depth": 20,
+      "unit": "in",
+      "linearFeet": 15,
+      "wallHeight": 98,
+      "island": false
+    },
+    "createdAt": "2025-11-20T04:17:38.839Z",
+    "updatedAt": "2025-12-02T04:17:38.839Z",
+    "quotesReceived": 4,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 16,
+    "images": [
+      {
+        "id": "rfq_1035_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1035a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1035_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1035b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1036",
+    "title": "Galley Kitchen Refresh",
+    "customerId": "cust_05",
+    "status": "quoting",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "high_gloss",
+    "material": "White oak veneer",
+    "style": "Scandinavian",
+    "budgetMin": 19000,
+    "budgetMax": 33000,
+    "timeline": "5–6 weeks",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 171,
+      "height": 108,
+      "depth": 20,
+      "unit": "in",
+      "linearFeet": 14,
+      "wallHeight": 108,
+      "island": false
+    },
+    "createdAt": "2026-06-12T23:27:32.181Z",
+    "updatedAt": "2026-06-25T23:27:32.181Z",
+    "quotesReceived": 2,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 24,
+    "images": [
+      {
+        "id": "rfq_1036_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1036a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1037",
+    "title": "Wardrobe Built-ins",
+    "customerId": "cust_12",
+    "status": "draft",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Wardrobe"
+    ],
+    "finish": "stained_wood",
+    "material": "Paint-grade MDF",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 36000,
+    "budgetMax": 52000,
+    "timeline": "Flexible",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 32,
+      "height": 95,
+      "depth": 21,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 95,
+      "island": false
+    },
+    "createdAt": "2026-07-27T11:34:46.041Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "quotesReceived": 0,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 18,
+    "images": [
+      {
+        "id": "rfq_1037_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1037a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1038",
+    "title": "Modern Walnut Kitchen",
+    "customerId": "cust_14",
+    "status": "quoted",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "high_gloss",
+    "material": "European plywood",
+    "style": "Mid-century",
+    "budgetMin": 36000,
+    "budgetMax": 42000,
+    "timeline": "Flexible",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 33,
+      "height": 106,
+      "depth": 17,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 106,
+      "island": true
+    },
+    "createdAt": "2026-06-27T09:08:33.578Z",
+    "updatedAt": "2026-08-04T09:08:33.578Z",
+    "quotesReceived": 0,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 21,
+    "images": [
+      {
+        "id": "rfq_1038_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1038a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1039",
+    "title": "Dressing Room Cabinets",
+    "customerId": "cust_04",
+    "status": "draft",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Dressing"
+    ],
+    "finish": "stained_wood",
+    "material": "European plywood",
+    "style": "Scandinavian",
+    "budgetMin": 32000,
+    "budgetMax": 42000,
+    "timeline": "9–12 weeks",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 89,
+      "height": 95,
+      "depth": 14,
+      "unit": "in",
+      "linearFeet": 7,
+      "wallHeight": 95,
+      "island": false
+    },
+    "createdAt": "2025-11-27T16:37:18.961Z",
+    "updatedAt": "2026-01-03T16:37:18.961Z",
+    "quotesReceived": 0,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "distanceKm": 51,
+    "images": [
+      {
+        "id": "rfq_1039_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1039a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1040",
+    "title": "Galley Kitchen Refresh",
+    "customerId": "cust_19",
+    "status": "awarded",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "high_gloss",
+    "material": "Walnut veneer on plywood",
+    "style": "Mid-century",
+    "budgetMin": 9000,
+    "budgetMax": 27000,
+    "timeline": "7–8 weeks",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 28,
+      "height": 90,
+      "depth": 18,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 90,
+      "island": true
+    },
+    "createdAt": "2026-02-10T17:07:56.197Z",
+    "updatedAt": "2026-02-27T17:07:56.197Z",
+    "quotesReceived": 0,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "distanceKm": 20,
+    "images": [
+      {
+        "id": "rfq_1040_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1040a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1041",
+    "title": "Scandi Pantry Fit-out",
+    "customerId": "cust_02",
+    "status": "awarded",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Scandi"
+    ],
+    "finish": "laminate",
+    "material": "Birch plywood",
+    "style": "European contemporary",
+    "budgetMin": 40000,
+    "budgetMax": 45000,
+    "timeline": "7–8 weeks",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 131,
+      "height": 100,
+      "depth": 26,
+      "unit": "in",
+      "linearFeet": 11,
+      "wallHeight": 100,
+      "island": false
+    },
+    "createdAt": "2026-06-23T02:17:14.686Z",
+    "updatedAt": "2026-07-14T02:17:14.686Z",
+    "quotesReceived": 2,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "distanceKm": 59,
+    "images": [
+      {
+        "id": "rfq_1041_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1041a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1041_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1041b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_03"
+  },
+  {
+    "id": "rfq_1042",
+    "title": "Utility Room Storage #42",
+    "customerId": "cust_12",
+    "status": "quoting",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Utility"
+    ],
+    "finish": "laminate",
+    "material": "European plywood",
+    "style": "Shaker",
+    "budgetMin": 36000,
+    "budgetMax": 43000,
+    "timeline": "5–6 weeks",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 44,
+      "height": 92,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 92,
+      "island": false
+    },
+    "createdAt": "2026-05-14T07:45:47.887Z",
+    "updatedAt": "2026-05-25T07:45:47.887Z",
+    "quotesReceived": 2,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 38,
+    "images": [
+      {
+        "id": "rfq_1042_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1042a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1042_img2",
+        "name": "laundry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1042b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1043",
+    "title": "Scandi Pantry Fit-out",
+    "customerId": "cust_09",
+    "status": "quoted",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Scandi"
+    ],
+    "finish": "high_gloss",
+    "material": "White oak veneer",
+    "style": "Shaker",
+    "budgetMin": 5000,
+    "budgetMax": 17000,
+    "timeline": "9–12 weeks",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 169,
+      "height": 96,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 14,
+      "wallHeight": 96,
+      "island": false
+    },
+    "createdAt": "2026-02-11T12:03:04.222Z",
+    "updatedAt": "2026-02-23T12:03:04.222Z",
+    "quotesReceived": 5,
+    "location": "Fremont, CA",
+    "zip": "94538",
+    "distanceKm": 45,
+    "images": [
+      {
+        "id": "rfq_1043_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1043a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1044",
+    "title": "Pull-out Pantry System",
+    "customerId": "cust_20",
+    "status": "completed",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "stained_wood",
+    "material": "Solid walnut",
+    "style": "Shaker",
+    "budgetMin": 31000,
+    "budgetMax": 44000,
+    "timeline": "Flexible",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 113,
+      "height": 107,
+      "depth": 22,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 107,
+      "island": false
+    },
+    "createdAt": "2026-02-01T13:32:44.170Z",
+    "updatedAt": "2026-02-23T13:32:44.170Z",
+    "quotesReceived": 4,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 48,
+    "images": [
+      {
+        "id": "rfq_1044_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1044a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1044_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1044b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_08"
+  },
+  {
+    "id": "rfq_1045",
+    "title": "Pull-out Pantry System",
+    "customerId": "cust_02",
+    "status": "quoted",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "laminate",
+    "material": "White oak solid",
+    "style": "European contemporary",
+    "budgetMin": 34000,
+    "budgetMax": 47000,
+    "timeline": "Flexible",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 65,
+      "height": 90,
+      "depth": 24,
+      "unit": "in",
+      "linearFeet": 5,
+      "wallHeight": 90,
+      "island": false
+    },
+    "createdAt": "2026-02-24T00:29:43.896Z",
+    "updatedAt": "2026-03-08T00:29:43.896Z",
+    "quotesReceived": 1,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "distanceKm": 61,
+    "images": [
+      {
+        "id": "rfq_1045_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1045a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1046",
+    "title": "Utility Room Storage",
+    "customerId": "cust_08",
+    "status": "quoting",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Utility"
+    ],
+    "finish": "wood_veneer",
+    "material": "European plywood",
+    "style": "Minimal handleless",
+    "budgetMin": 37000,
+    "budgetMax": 48000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 41,
+      "height": 103,
+      "depth": 26,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 103,
+      "island": false
+    },
+    "createdAt": "2026-01-16T02:06:40.995Z",
+    "updatedAt": "2026-02-02T02:06:40.995Z",
+    "quotesReceived": 0,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 56,
+    "images": [
+      {
+        "id": "rfq_1046_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1046a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1047",
+    "title": "Media + Office Wall",
+    "customerId": "cust_19",
+    "status": "completed",
+    "cabinetType": "office",
+    "rooms": [
+      "Media"
+    ],
+    "finish": "matte_paint",
+    "material": "Paint-grade maple",
+    "style": "Scandinavian",
+    "budgetMin": 44000,
+    "budgetMax": 62000,
+    "timeline": "Flexible",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 69,
+      "height": 90,
+      "depth": 17,
+      "unit": "in",
+      "linearFeet": 6,
+      "wallHeight": 90,
+      "island": false
+    },
+    "createdAt": "2026-02-19T08:43:59.491Z",
+    "updatedAt": "2026-03-21T08:43:59.491Z",
+    "quotesReceived": 1,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "distanceKm": 56,
+    "images": [
+      {
+        "id": "rfq_1047_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1047a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1048",
+    "title": "Scandi Pantry Fit-out",
+    "customerId": "cust_12",
+    "status": "completed",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Scandi"
+    ],
+    "finish": "stained_wood",
+    "material": "Walnut veneer on plywood",
+    "style": "Transitional",
+    "budgetMin": 22000,
+    "budgetMax": 25000,
+    "timeline": "Urgent",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 133,
+      "height": 99,
+      "depth": 12,
+      "unit": "in",
+      "linearFeet": 11,
+      "wallHeight": 99,
+      "island": false
+    },
+    "createdAt": "2026-03-09T07:01:31.650Z",
+    "updatedAt": "2026-03-28T07:01:31.650Z",
+    "quotesReceived": 5,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 7,
+    "images": [
+      {
+        "id": "rfq_1048_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1048a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1049",
+    "title": "Guest Bath Vanity #49",
+    "customerId": "cust_20",
+    "status": "in_production",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Guest"
+    ],
+    "finish": "matte_paint",
+    "material": "Solid walnut",
+    "style": "Coastal traditional",
+    "budgetMin": 27000,
+    "budgetMax": 36000,
+    "timeline": "9–12 weeks",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 174,
+      "height": 35,
+      "depth": 20,
+      "unit": "in",
+      "linearFeet": 15,
+      "wallHeight": 35,
+      "island": false
+    },
+    "createdAt": "2026-01-12T03:22:53.355Z",
+    "updatedAt": "2026-01-24T03:22:53.355Z",
+    "quotesReceived": 0,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 36,
+    "images": [
+      {
+        "id": "rfq_1049_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1049a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1049_img2",
+        "name": "bathroom-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1049b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1050",
+    "title": "Scandi Pantry Fit-out",
+    "customerId": "cust_14",
+    "status": "awarded",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Scandi"
+    ],
+    "finish": "matte_paint",
+    "material": "Birch plywood",
+    "style": "Mid-century",
+    "budgetMin": 7000,
+    "budgetMax": 11000,
+    "timeline": "7–8 weeks",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 167,
+      "height": 85,
+      "depth": 23,
+      "unit": "in",
+      "linearFeet": 14,
+      "wallHeight": 85,
+      "island": false
+    },
+    "createdAt": "2026-08-05T11:46:32.206Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "quotesReceived": 2,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 36,
+    "images": [
+      {
+        "id": "rfq_1050_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1050a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1051",
+    "title": "Island Kitchen Package",
+    "customerId": "cust_03",
+    "status": "quoting",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "wood_veneer",
+    "material": "White oak solid",
+    "style": "Shaker",
+    "budgetMin": 42000,
+    "budgetMax": 59000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 143,
+      "height": 89,
+      "depth": 28,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 89,
+      "island": true
+    },
+    "createdAt": "2026-03-03T03:53:25.240Z",
+    "updatedAt": "2026-03-07T03:53:25.240Z",
+    "quotesReceived": 5,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 8,
+    "images": [
+      {
+        "id": "rfq_1051_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1051a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1051_img2",
+        "name": "kitchen-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1051b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1052",
+    "title": "Modern Walnut Kitchen",
+    "customerId": "cust_18",
+    "status": "awarded",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "matte_paint",
+    "material": "Paint-grade MDF",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 28000,
+    "budgetMax": 38000,
+    "timeline": "Urgent",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 151,
+      "height": 102,
+      "depth": 23,
+      "unit": "in",
+      "linearFeet": 13,
+      "wallHeight": 102,
+      "island": true
+    },
+    "createdAt": "2026-05-07T21:01:32.529Z",
+    "updatedAt": "2026-06-11T21:01:32.529Z",
+    "quotesReceived": 4,
+    "location": "Daly City, CA",
+    "zip": "94015",
+    "distanceKm": 58,
+    "images": [
+      {
+        "id": "rfq_1052_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1052a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ],
+    "awardedVendorId": "vend_08"
+  },
+  {
+    "id": "rfq_1053",
+    "title": "Home Office Built-ins",
+    "customerId": "cust_05",
+    "status": "quoting",
+    "cabinetType": "office",
+    "rooms": [
+      "Home"
+    ],
+    "finish": "high_gloss",
+    "material": "Birch plywood",
+    "style": "Transitional",
+    "budgetMin": 16000,
+    "budgetMax": 20000,
+    "timeline": "7–8 weeks",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 180,
+      "height": 86,
+      "depth": 21,
+      "unit": "in",
+      "linearFeet": 15,
+      "wallHeight": 86,
+      "island": false
+    },
+    "createdAt": "2025-12-29T02:02:46.996Z",
+    "updatedAt": "2025-12-30T02:02:46.996Z",
+    "quotesReceived": 2,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 9,
+    "images": [
+      {
+        "id": "rfq_1053_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1053a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1053_img2",
+        "name": "office-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1053b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1054",
+    "title": "Media + Office Wall",
+    "customerId": "cust_13",
+    "status": "awarded",
+    "cabinetType": "office",
+    "rooms": [
+      "Media"
+    ],
+    "finish": "satin_paint",
+    "material": "White oak solid",
+    "style": "Minimal handleless",
+    "budgetMin": 22000,
+    "budgetMax": 34000,
+    "timeline": "3–4 weeks",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 52,
+      "height": 101,
+      "depth": 13,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 101,
+      "island": false
+    },
+    "createdAt": "2026-07-25T10:19:01.743Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "quotesReceived": 2,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 33,
+    "images": [
+      {
+        "id": "rfq_1054_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1054a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1055",
+    "title": "Floor-to-Ceiling Wardrobe",
+    "customerId": "cust_10",
+    "status": "submitted",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Floor-to-Ceiling"
+    ],
+    "finish": "high_gloss",
+    "material": "Solid walnut",
+    "style": "Shaker",
+    "budgetMin": 45000,
+    "budgetMax": 51000,
+    "timeline": "7–8 weeks",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 44,
+      "height": 99,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 99,
+      "island": false
+    },
+    "createdAt": "2026-06-20T12:16:31.517Z",
+    "updatedAt": "2026-07-26T12:16:31.517Z",
+    "quotesReceived": 5,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 4,
+    "images": [
+      {
+        "id": "rfq_1055_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1055a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1056",
+    "title": "Galley Kitchen Refresh #56",
+    "customerId": "cust_11",
+    "status": "completed",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "high_gloss",
+    "material": "Birch plywood",
+    "style": "Mid-century",
+    "budgetMin": 22000,
+    "budgetMax": 28000,
+    "timeline": "Urgent",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 99,
+      "height": 94,
+      "depth": 22,
+      "unit": "in",
+      "linearFeet": 8,
+      "wallHeight": 94,
+      "island": true
+    },
+    "createdAt": "2026-06-25T22:28:10.706Z",
+    "updatedAt": "2026-07-17T22:28:10.706Z",
+    "quotesReceived": 2,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 36,
+    "images": [
+      {
+        "id": "rfq_1056_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1056a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1056_img2",
+        "name": "kitchen-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1056b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_04"
+  },
+  {
+    "id": "rfq_1057",
+    "title": "Galley Kitchen Refresh",
+    "customerId": "cust_13",
+    "status": "in_production",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "laminate",
+    "material": "White oak veneer",
+    "style": "Transitional",
+    "budgetMin": 37000,
+    "budgetMax": 49000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 56,
+      "height": 88,
+      "depth": 22,
+      "unit": "in",
+      "linearFeet": 5,
+      "wallHeight": 88,
+      "island": false
+    },
+    "createdAt": "2025-12-25T22:42:27.170Z",
+    "updatedAt": "2026-01-17T22:42:27.170Z",
+    "quotesReceived": 0,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 26,
+    "images": [
+      {
+        "id": "rfq_1057_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1057a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1057_img2",
+        "name": "kitchen-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1057b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1058",
+    "title": "Bath Vanity Pair",
+    "customerId": "cust_04",
+    "status": "draft",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Bath"
+    ],
+    "finish": "matte_paint",
+    "material": "White oak veneer",
+    "style": "Mid-century",
+    "budgetMin": 11000,
+    "budgetMax": 13000,
+    "timeline": "Urgent",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 82,
+      "height": 38,
+      "depth": 12,
+      "unit": "in",
+      "linearFeet": 7,
+      "wallHeight": 38,
+      "island": false
+    },
+    "createdAt": "2025-11-11T03:00:06.264Z",
+    "updatedAt": "2025-11-21T03:00:06.264Z",
+    "quotesReceived": 0,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "distanceKm": 55,
+    "images": [
+      {
+        "id": "rfq_1058_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1058a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1059",
+    "title": "Wardrobe Built-ins",
+    "customerId": "cust_05",
+    "status": "in_production",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Wardrobe"
+    ],
+    "finish": "stained_wood",
+    "material": "Walnut veneer on plywood",
+    "style": "Coastal traditional",
+    "budgetMin": 37000,
+    "budgetMax": 39000,
+    "timeline": "3–4 weeks",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 143,
+      "height": 89,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 89,
+      "island": false
+    },
+    "createdAt": "2026-04-29T08:07:41.329Z",
+    "updatedAt": "2026-05-31T08:07:41.329Z",
+    "quotesReceived": 1,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 46,
+    "images": [
+      {
+        "id": "rfq_1059_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1059a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1059_img2",
+        "name": "wardrobe-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1059b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1060",
+    "title": "Pull-out Pantry System",
+    "customerId": "cust_17",
+    "status": "quoting",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "laminate",
+    "material": "Paint-grade maple",
+    "style": "Minimal handleless",
+    "budgetMin": 45000,
+    "budgetMax": 54000,
+    "timeline": "7–8 weeks",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 49,
+      "height": 87,
+      "depth": 22,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 87,
+      "island": false
+    },
+    "createdAt": "2026-05-18T18:47:31.063Z",
+    "updatedAt": "2026-06-12T18:47:31.063Z",
+    "quotesReceived": 3,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "distanceKm": 52,
+    "images": [
+      {
+        "id": "rfq_1060_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1060a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1061",
+    "title": "Media + Office Wall",
+    "customerId": "cust_05",
+    "status": "awarded",
+    "cabinetType": "office",
+    "rooms": [
+      "Media"
+    ],
+    "finish": "satin_paint",
+    "material": "Paint-grade maple",
+    "style": "European contemporary",
+    "budgetMin": 25000,
+    "budgetMax": 39000,
+    "timeline": "3–4 weeks",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 41,
+      "height": 86,
+      "depth": 20,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 86,
+      "island": false
+    },
+    "createdAt": "2025-11-22T08:05:14.010Z",
+    "updatedAt": "2025-12-21T08:05:14.010Z",
+    "quotesReceived": 0,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 60,
+    "images": [
+      {
+        "id": "rfq_1061_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1061a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1061_img2",
+        "name": "office-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1061b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1062",
+    "title": "Floor-to-Ceiling Wardrobe",
+    "customerId": "cust_01",
+    "status": "quoted",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Floor-to-Ceiling"
+    ],
+    "finish": "wood_veneer",
+    "material": "White oak solid",
+    "style": "Minimal handleless",
+    "budgetMin": 23000,
+    "budgetMax": 36000,
+    "timeline": "Flexible",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 34,
+      "height": 97,
+      "depth": 20,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 97,
+      "island": false
+    },
+    "createdAt": "2026-05-19T11:04:28.949Z",
+    "updatedAt": "2026-06-06T11:04:28.949Z",
+    "quotesReceived": 1,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 50,
+    "images": [
+      {
+        "id": "rfq_1062_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1062a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1063",
+    "title": "Home Office Built-ins #63",
+    "customerId": "cust_17",
+    "status": "cancelled",
+    "cabinetType": "office",
+    "rooms": [
+      "Home"
+    ],
+    "finish": "high_gloss",
+    "material": "Paint-grade maple",
+    "style": "Minimal handleless",
+    "budgetMin": 44000,
+    "budgetMax": 58000,
+    "timeline": "9–12 weeks",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 161,
+      "height": 88,
+      "depth": 16,
+      "unit": "in",
+      "linearFeet": 13,
+      "wallHeight": 88,
+      "island": false
+    },
+    "createdAt": "2025-12-30T11:47:55.221Z",
+    "updatedAt": "2026-01-12T11:47:55.221Z",
+    "quotesReceived": 0,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "distanceKm": 12,
+    "images": [
+      {
+        "id": "rfq_1063_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1063a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1063_img2",
+        "name": "office-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1063b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1064",
+    "title": "Feature Wall Cabinets",
+    "customerId": "cust_11",
+    "status": "in_production",
+    "cabinetType": "custom",
+    "rooms": [
+      "Feature"
+    ],
+    "finish": "satin_paint",
+    "material": "Melamine with oak edge banding",
+    "style": "Scandinavian",
+    "budgetMin": 37000,
+    "budgetMax": 43000,
+    "timeline": "7–8 weeks",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 103,
+      "height": 107,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 107,
+      "island": false
+    },
+    "createdAt": "2026-06-24T02:18:14.633Z",
+    "updatedAt": "2026-08-03T02:18:14.633Z",
+    "quotesReceived": 2,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 24,
+    "images": [
+      {
+        "id": "rfq_1064_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1064a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1065",
+    "title": "Bespoke Built-ins",
+    "customerId": "cust_03",
+    "status": "awarded",
+    "cabinetType": "custom",
+    "rooms": [
+      "Bespoke"
+    ],
+    "finish": "laminate",
+    "material": "European plywood",
+    "style": "Shaker",
+    "budgetMin": 26000,
+    "budgetMax": 41000,
+    "timeline": "3–4 weeks",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 32,
+      "height": 92,
+      "depth": 18,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 92,
+      "island": false
+    },
+    "createdAt": "2026-05-26T09:25:02.794Z",
+    "updatedAt": "2026-06-07T09:25:02.794Z",
+    "quotesReceived": 4,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 4,
+    "images": [
+      {
+        "id": "rfq_1065_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1065a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ],
+    "awardedVendorId": "vend_24"
+  },
+  {
+    "id": "rfq_1066",
+    "title": "Mudroom Bench Cabinets",
+    "customerId": "cust_17",
+    "status": "quoting",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Mudroom"
+    ],
+    "finish": "wood_veneer",
+    "material": "White oak veneer",
+    "style": "Minimal handleless",
+    "budgetMin": 15000,
+    "budgetMax": 17000,
+    "timeline": "Flexible",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 31,
+      "height": 95,
+      "depth": 13,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 95,
+      "island": false
+    },
+    "createdAt": "2026-01-28T21:19:27.687Z",
+    "updatedAt": "2026-02-27T21:19:27.687Z",
+    "quotesReceived": 2,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "distanceKm": 34,
+    "images": [
+      {
+        "id": "rfq_1066_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1066a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1067",
+    "title": "Floating Bathroom Cabinets",
+    "customerId": "cust_18",
+    "status": "quoted",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Floating"
+    ],
+    "finish": "laminate",
+    "material": "Paint-grade MDF",
+    "style": "Transitional",
+    "budgetMin": 21000,
+    "budgetMax": 28000,
+    "timeline": "Urgent",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 149,
+      "height": 32,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 32,
+      "island": false
+    },
+    "createdAt": "2026-03-22T02:56:13.576Z",
+    "updatedAt": "2026-03-25T02:56:13.576Z",
+    "quotesReceived": 2,
+    "location": "Daly City, CA",
+    "zip": "94015",
+    "distanceKm": 12,
+    "images": [
+      {
+        "id": "rfq_1067_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1067a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1068",
+    "title": "Laundry + Mudroom Cabinets",
+    "customerId": "cust_13",
+    "status": "quoting",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Laundry"
+    ],
+    "finish": "laminate",
+    "material": "European plywood",
+    "style": "Scandinavian",
+    "budgetMin": 33000,
+    "budgetMax": 46000,
+    "timeline": "Flexible",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 107,
+      "height": 88,
+      "depth": 17,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 88,
+      "island": false
+    },
+    "createdAt": "2026-05-09T10:38:11.312Z",
+    "updatedAt": "2026-06-18T10:38:11.312Z",
+    "quotesReceived": 2,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 15,
+    "images": [
+      {
+        "id": "rfq_1068_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1068a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1069",
+    "title": "Kitchen Cabinets",
+    "customerId": "cust_03",
+    "status": "completed",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "satin_paint",
+    "material": "European plywood",
+    "style": "Transitional",
+    "budgetMin": 22000,
+    "budgetMax": 25000,
+    "timeline": "Urgent",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 36,
+      "height": 89,
+      "depth": 12,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 89,
+      "island": false
+    },
+    "createdAt": "2026-01-17T08:59:28.146Z",
+    "updatedAt": "2026-02-22T08:59:28.146Z",
+    "quotesReceived": 4,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 43,
+    "images": [
+      {
+        "id": "rfq_1069_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1069a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ],
+    "awardedVendorId": "vend_23"
+  },
+  {
+    "id": "rfq_1070",
+    "title": "Bespoke Built-ins #70",
+    "customerId": "cust_01",
+    "status": "quoting",
+    "cabinetType": "custom",
+    "rooms": [
+      "Bespoke"
+    ],
+    "finish": "stained_wood",
+    "material": "Lacquered MDF",
+    "style": "Scandinavian",
+    "budgetMin": 40000,
+    "budgetMax": 45000,
+    "timeline": "7–8 weeks",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 29,
+      "height": 101,
+      "depth": 28,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 101,
+      "island": false
+    },
+    "createdAt": "2026-04-18T16:03:20.026Z",
+    "updatedAt": "2026-05-26T16:03:20.026Z",
+    "quotesReceived": 3,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 15,
+    "images": [
+      {
+        "id": "rfq_1070_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1070a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1071",
+    "title": "Guest Bath Vanity",
+    "customerId": "cust_12",
+    "status": "cancelled",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Guest"
+    ],
+    "finish": "stained_wood",
+    "material": "Melamine with oak edge banding",
+    "style": "European contemporary",
+    "budgetMin": 41000,
+    "budgetMax": 43000,
+    "timeline": "7–8 weeks",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 75,
+      "height": 38,
+      "depth": 19,
+      "unit": "in",
+      "linearFeet": 6,
+      "wallHeight": 38,
+      "island": false
+    },
+    "createdAt": "2026-04-27T17:29:50.104Z",
+    "updatedAt": "2026-05-25T17:29:50.104Z",
+    "quotesReceived": 0,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 43,
+    "images": [
+      {
+        "id": "rfq_1071_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1071a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1072",
+    "title": "Floating Bathroom Cabinets",
+    "customerId": "cust_03",
+    "status": "quoting",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Floating"
+    ],
+    "finish": "laminate",
+    "material": "European plywood",
+    "style": "Transitional",
+    "budgetMin": 43000,
+    "budgetMax": 49000,
+    "timeline": "Flexible",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 105,
+      "height": 32,
+      "depth": 23,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 32,
+      "island": false
+    },
+    "createdAt": "2026-01-12T20:58:48.322Z",
+    "updatedAt": "2026-01-30T20:58:48.322Z",
+    "quotesReceived": 3,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 31,
+    "images": [
+      {
+        "id": "rfq_1072_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1072a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1073",
+    "title": "Pull-out Pantry System",
+    "customerId": "cust_14",
+    "status": "in_production",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "stained_wood",
+    "material": "Walnut veneer on plywood",
+    "style": "Transitional",
+    "budgetMin": 14000,
+    "budgetMax": 24000,
+    "timeline": "9–12 weeks",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 137,
+      "height": 99,
+      "depth": 13,
+      "unit": "in",
+      "linearFeet": 11,
+      "wallHeight": 99,
+      "island": false
+    },
+    "createdAt": "2025-12-11T13:17:01.160Z",
+    "updatedAt": "2025-12-31T13:17:01.160Z",
+    "quotesReceived": 5,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 43,
+    "images": [
+      {
+        "id": "rfq_1073_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1073a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1073_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1073b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_14"
+  },
+  {
+    "id": "rfq_1074",
+    "title": "Pull-out Pantry System",
+    "customerId": "cust_04",
+    "status": "submitted",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "stained_wood",
+    "material": "Paint-grade MDF",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 19000,
+    "budgetMax": 32000,
+    "timeline": "Flexible",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 175,
+      "height": 94,
+      "depth": 16,
+      "unit": "in",
+      "linearFeet": 15,
+      "wallHeight": 94,
+      "island": false
+    },
+    "createdAt": "2026-07-20T05:42:36.190Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "quotesReceived": 3,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "distanceKm": 9,
+    "images": [
+      {
+        "id": "rfq_1074_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1074a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1074_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1074b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1075",
+    "title": "Bespoke Built-ins",
+    "customerId": "cust_20",
+    "status": "quoted",
+    "cabinetType": "custom",
+    "rooms": [
+      "Bespoke"
+    ],
+    "finish": "stained_wood",
+    "material": "Melamine with oak edge banding",
+    "style": "Mid-century",
+    "budgetMin": 10000,
+    "budgetMax": 12000,
+    "timeline": "Urgent",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 66,
+      "height": 88,
+      "depth": 14,
+      "unit": "in",
+      "linearFeet": 6,
+      "wallHeight": 88,
+      "island": false
+    },
+    "createdAt": "2026-06-14T11:50:25.374Z",
+    "updatedAt": "2026-06-20T11:50:25.374Z",
+    "quotesReceived": 4,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 63,
+    "images": [
+      {
+        "id": "rfq_1075_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1075a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1076",
+    "title": "Media + Office Wall",
+    "customerId": "cust_13",
+    "status": "quoting",
+    "cabinetType": "office",
+    "rooms": [
+      "Media"
+    ],
+    "finish": "wood_veneer",
+    "material": "Solid walnut",
+    "style": "Coastal traditional",
+    "budgetMin": 41000,
+    "budgetMax": 58000,
+    "timeline": "5–6 weeks",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 116,
+      "height": 100,
+      "depth": 22,
+      "unit": "in",
+      "linearFeet": 10,
+      "wallHeight": 100,
+      "island": false
+    },
+    "createdAt": "2026-06-16T16:06:19.418Z",
+    "updatedAt": "2026-07-14T16:06:19.418Z",
+    "quotesReceived": 3,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 6,
+    "images": [
+      {
+        "id": "rfq_1076_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1076a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1077",
+    "title": "Media + Office Wall #77",
+    "customerId": "cust_15",
+    "status": "draft",
+    "cabinetType": "office",
+    "rooms": [
+      "Media"
+    ],
+    "finish": "laminate",
+    "material": "Paint-grade MDF",
+    "style": "Scandinavian",
+    "budgetMin": 38000,
+    "budgetMax": 51000,
+    "timeline": "7–8 weeks",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 128,
+      "height": 107,
+      "depth": 21,
+      "unit": "in",
+      "linearFeet": 11,
+      "wallHeight": 107,
+      "island": false
+    },
+    "createdAt": "2026-03-26T12:28:38.947Z",
+    "updatedAt": "2026-04-30T12:28:38.947Z",
+    "quotesReceived": 0,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 63,
+    "images": [
+      {
+        "id": "rfq_1077_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1077a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1078",
+    "title": "Kitchen Cabinets",
+    "customerId": "cust_08",
+    "status": "quoting",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "matte_paint",
+    "material": "Birch plywood",
+    "style": "Minimal handleless",
+    "budgetMin": 27000,
+    "budgetMax": 42000,
+    "timeline": "9–12 weeks",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Paint color TBD.",
+    "dimensions": {
+      "width": 156,
+      "height": 107,
+      "depth": 28,
+      "unit": "in",
+      "linearFeet": 13,
+      "wallHeight": 107,
+      "island": true
+    },
+    "createdAt": "2026-07-25T07:42:58.949Z",
+    "updatedAt": "2026-07-27T07:42:58.949Z",
+    "quotesReceived": 0,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 16,
+    "images": [
+      {
+        "id": "rfq_1078_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1078a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1079",
+    "title": "Guest Bath Vanity",
+    "customerId": "cust_17",
+    "status": "completed",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Guest"
+    ],
+    "finish": "matte_paint",
+    "material": "European plywood",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 27000,
+    "budgetMax": 30000,
+    "timeline": "7–8 weeks",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 47,
+      "height": 30,
+      "depth": 19,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 30,
+      "island": false
+    },
+    "createdAt": "2026-02-03T11:58:58.544Z",
+    "updatedAt": "2026-02-24T11:58:58.544Z",
+    "quotesReceived": 1,
+    "location": "Palo Alto, CA",
+    "zip": "94301",
+    "distanceKm": 22,
+    "images": [
+      {
+        "id": "rfq_1079_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1079a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1080",
+    "title": "Pull-out Pantry System",
+    "customerId": "cust_01",
+    "status": "submitted",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "laminate",
+    "material": "European plywood",
+    "style": "Shaker",
+    "budgetMin": 23000,
+    "budgetMax": 41000,
+    "timeline": "7–8 weeks",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 102,
+      "height": 92,
+      "depth": 15,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 92,
+      "island": false
+    },
+    "createdAt": "2026-06-15T00:16:10.526Z",
+    "updatedAt": "2026-07-01T00:16:10.526Z",
+    "quotesReceived": 0,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 38,
+    "images": [
+      {
+        "id": "rfq_1080_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1080a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1081",
+    "title": "Bath Vanity Pair",
+    "customerId": "cust_11",
+    "status": "awarded",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Bath"
+    ],
+    "finish": "stained_wood",
+    "material": "White oak veneer",
+    "style": "Mid-century",
+    "budgetMin": 22000,
+    "budgetMax": 38000,
+    "timeline": "5–6 weeks",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 108,
+      "height": 39,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 39,
+      "island": false
+    },
+    "createdAt": "2026-03-16T11:59:34.930Z",
+    "updatedAt": "2026-04-05T11:59:34.930Z",
+    "quotesReceived": 2,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 38,
+    "images": [
+      {
+        "id": "rfq_1081_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1081a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1081_img2",
+        "name": "bathroom-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1081b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_14"
+  },
+  {
+    "id": "rfq_1082",
+    "title": "Modern Walnut Kitchen",
+    "customerId": "cust_13",
+    "status": "awarded",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "wood_veneer",
+    "material": "Birch plywood",
+    "style": "Shaker",
+    "budgetMin": 23000,
+    "budgetMax": 36000,
+    "timeline": "7–8 weeks",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 162,
+      "height": 107,
+      "depth": 13,
+      "unit": "in",
+      "linearFeet": 14,
+      "wallHeight": 107,
+      "island": false
+    },
+    "createdAt": "2026-04-07T10:00:58.223Z",
+    "updatedAt": "2026-04-20T10:00:58.223Z",
+    "quotesReceived": 2,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 57,
+    "images": [
+      {
+        "id": "rfq_1082_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1082a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1083",
+    "title": "Utility Room Storage",
+    "customerId": "cust_05",
+    "status": "awarded",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Utility"
+    ],
+    "finish": "wood_veneer",
+    "material": "White oak solid",
+    "style": "Coastal traditional",
+    "budgetMin": 18000,
+    "budgetMax": 26000,
+    "timeline": "5–6 weeks",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 67,
+      "height": 84,
+      "depth": 27,
+      "unit": "in",
+      "linearFeet": 6,
+      "wallHeight": 84,
+      "island": false
+    },
+    "createdAt": "2025-12-30T10:46:35.328Z",
+    "updatedAt": "2026-01-20T10:46:35.328Z",
+    "quotesReceived": 2,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 18,
+    "images": [
+      {
+        "id": "rfq_1083_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1083a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1083_img2",
+        "name": "laundry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1083b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1084",
+    "title": "Scandi Pantry Fit-out #84",
+    "customerId": "cust_03",
+    "status": "awarded",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Scandi"
+    ],
+    "finish": "satin_paint",
+    "material": "European plywood",
+    "style": "Mid-century",
+    "budgetMin": 24000,
+    "budgetMax": 39000,
+    "timeline": "7–8 weeks",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 152,
+      "height": 103,
+      "depth": 24,
+      "unit": "in",
+      "linearFeet": 13,
+      "wallHeight": 103,
+      "island": false
+    },
+    "createdAt": "2026-03-10T04:18:46.226Z",
+    "updatedAt": "2026-03-26T04:18:46.226Z",
+    "quotesReceived": 3,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 61,
+    "images": [
+      {
+        "id": "rfq_1084_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1084a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1084_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1084b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ],
+    "awardedVendorId": "vend_17"
+  },
+  {
+    "id": "rfq_1085",
+    "title": "Wardrobe Built-ins",
+    "customerId": "cust_02",
+    "status": "completed",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Wardrobe"
+    ],
+    "finish": "matte_paint",
+    "material": "Walnut veneer on plywood",
+    "style": "Minimal handleless",
+    "budgetMin": 28000,
+    "budgetMax": 37000,
+    "timeline": "3–4 weeks",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. LED lighting preferred.",
+    "dimensions": {
+      "width": 170,
+      "height": 88,
+      "depth": 12,
+      "unit": "in",
+      "linearFeet": 14,
+      "wallHeight": 88,
+      "island": false
+    },
+    "createdAt": "2025-12-15T10:23:37.542Z",
+    "updatedAt": "2026-01-14T10:23:37.542Z",
+    "quotesReceived": 1,
+    "location": "Redwood City, CA",
+    "zip": "94063",
+    "distanceKm": 37,
+    "images": [
+      {
+        "id": "rfq_1085_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1085a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1085_img2",
+        "name": "wardrobe-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1085b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1086",
+    "title": "Pull-out Pantry System",
+    "customerId": "cust_15",
+    "status": "quoting",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "stained_wood",
+    "material": "White oak veneer",
+    "style": "European contemporary",
+    "budgetMin": 9000,
+    "budgetMax": 21000,
+    "timeline": "Urgent",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 113,
+      "height": 84,
+      "depth": 12,
+      "unit": "in",
+      "linearFeet": 9,
+      "wallHeight": 84,
+      "island": false
+    },
+    "createdAt": "2026-03-12T18:34:55.346Z",
+    "updatedAt": "2026-04-05T18:34:55.346Z",
+    "quotesReceived": 4,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 7,
+    "images": [
+      {
+        "id": "rfq_1086_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1086a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1086_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1086b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1087",
+    "title": "Guest Bath Vanity",
+    "customerId": "cust_09",
+    "status": "quoting",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Guest"
+    ],
+    "finish": "wood_veneer",
+    "material": "European plywood",
+    "style": "Mid-century",
+    "budgetMin": 23000,
+    "budgetMax": 28000,
+    "timeline": "7–8 weeks",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 145,
+      "height": 34,
+      "depth": 20,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 34,
+      "island": false
+    },
+    "createdAt": "2025-12-27T12:40:56.393Z",
+    "updatedAt": "2026-01-27T12:40:56.393Z",
+    "quotesReceived": 2,
+    "location": "Fremont, CA",
+    "zip": "94538",
+    "distanceKm": 41,
+    "images": [
+      {
+        "id": "rfq_1087_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1087a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1088",
+    "title": "Pull-out Pantry System",
+    "customerId": "cust_11",
+    "status": "quoting",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Pull-out"
+    ],
+    "finish": "stained_wood",
+    "material": "Paint-grade maple",
+    "style": "Scandinavian",
+    "budgetMin": 31000,
+    "budgetMax": 46000,
+    "timeline": "Urgent",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 71,
+      "height": 105,
+      "depth": 19,
+      "unit": "in",
+      "linearFeet": 6,
+      "wallHeight": 105,
+      "island": false
+    },
+    "createdAt": "2026-03-03T15:04:51.774Z",
+    "updatedAt": "2026-03-15T15:04:51.774Z",
+    "quotesReceived": 0,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 20,
+    "images": [
+      {
+        "id": "rfq_1088_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1088a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1088_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1088b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1089",
+    "title": "Floor-to-Ceiling Wardrobe",
+    "customerId": "cust_18",
+    "status": "awarded",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Floor-to-Ceiling"
+    ],
+    "finish": "wood_veneer",
+    "material": "European plywood",
+    "style": "Transitional",
+    "budgetMin": 16000,
+    "budgetMax": 21000,
+    "timeline": "Flexible",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 101,
+      "height": 96,
+      "depth": 13,
+      "unit": "in",
+      "linearFeet": 8,
+      "wallHeight": 96,
+      "island": false
+    },
+    "createdAt": "2026-01-29T02:51:41.515Z",
+    "updatedAt": "2026-01-31T02:51:41.515Z",
+    "quotesReceived": 2,
+    "location": "Daly City, CA",
+    "zip": "94015",
+    "distanceKm": 57,
+    "images": [
+      {
+        "id": "rfq_1089_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1089a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1090",
+    "title": "Floor-to-Ceiling Wardrobe",
+    "customerId": "cust_10",
+    "status": "submitted",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Floor-to-Ceiling"
+    ],
+    "finish": "high_gloss",
+    "material": "Walnut veneer on plywood",
+    "style": "Shaker",
+    "budgetMin": 7000,
+    "budgetMax": 12000,
+    "timeline": "9–12 weeks",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 156,
+      "height": 99,
+      "depth": 19,
+      "unit": "in",
+      "linearFeet": 13,
+      "wallHeight": 99,
+      "island": false
+    },
+    "createdAt": "2025-12-12T12:25:08.261Z",
+    "updatedAt": "2026-01-02T12:25:08.261Z",
+    "quotesReceived": 1,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 53,
+    "images": [
+      {
+        "id": "rfq_1090_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1090a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1091",
+    "title": "Wardrobe Built-ins #91",
+    "customerId": "cust_06",
+    "status": "cancelled",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Wardrobe"
+    ],
+    "finish": "wood_veneer",
+    "material": "White oak veneer",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 31000,
+    "budgetMax": 37000,
+    "timeline": "Urgent",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 44,
+      "height": 97,
+      "depth": 14,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 97,
+      "island": false
+    },
+    "createdAt": "2026-06-14T23:12:20.355Z",
+    "updatedAt": "2026-07-17T23:12:20.355Z",
+    "quotesReceived": 0,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 49,
+    "images": [
+      {
+        "id": "rfq_1091_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1091a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1091_img2",
+        "name": "wardrobe-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1091b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1092",
+    "title": "Galley Kitchen Refresh",
+    "customerId": "cust_07",
+    "status": "in_production",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "matte_paint",
+    "material": "Walnut veneer on plywood",
+    "style": "Scandinavian",
+    "budgetMin": 28000,
+    "budgetMax": 44000,
+    "timeline": "5–6 weeks",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 143,
+      "height": 94,
+      "depth": 19,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 94,
+      "island": true
+    },
+    "createdAt": "2026-06-04T22:30:28.097Z",
+    "updatedAt": "2026-07-02T22:30:28.097Z",
+    "quotesReceived": 5,
+    "location": "Petaluma, CA",
+    "zip": "94952",
+    "distanceKm": 30,
+    "images": [
+      {
+        "id": "rfq_1092_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1092a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ],
+    "awardedVendorId": "vend_19"
+  },
+  {
+    "id": "rfq_1093",
+    "title": "Scandi Pantry Fit-out",
+    "customerId": "cust_07",
+    "status": "quoted",
+    "cabinetType": "pantry",
+    "rooms": [
+      "Scandi"
+    ],
+    "finish": "satin_paint",
+    "material": "European plywood",
+    "style": "Mid-century",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "timeline": "9–12 weeks",
+    "description": "Custom pantry cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 117,
+      "height": 93,
+      "depth": 14,
+      "unit": "in",
+      "linearFeet": 10,
+      "wallHeight": 93,
+      "island": false
+    },
+    "createdAt": "2026-08-05T05:27:55.138Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "quotesReceived": 1,
+    "location": "Petaluma, CA",
+    "zip": "94952",
+    "distanceKm": 34,
+    "images": [
+      {
+        "id": "rfq_1093_img1",
+        "name": "pantry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1093a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1093_img2",
+        "name": "pantry-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1093b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1094",
+    "title": "Feature Wall Cabinets",
+    "customerId": "cust_05",
+    "status": "submitted",
+    "cabinetType": "custom",
+    "rooms": [
+      "Feature"
+    ],
+    "finish": "matte_paint",
+    "material": "Melamine with oak edge banding",
+    "style": "Shaker",
+    "budgetMin": 11000,
+    "budgetMax": 29000,
+    "timeline": "Urgent",
+    "description": "Custom custom cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 132,
+      "height": 87,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 11,
+      "wallHeight": 87,
+      "island": false
+    },
+    "createdAt": "2026-01-14T17:22:10.775Z",
+    "updatedAt": "2026-02-11T17:22:10.775Z",
+    "quotesReceived": 2,
+    "location": "Berkeley, CA",
+    "zip": "94704",
+    "distanceKm": 26,
+    "images": [
+      {
+        "id": "rfq_1094_img1",
+        "name": "custom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1094a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1094_img2",
+        "name": "custom-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1094b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1095",
+    "title": "Dressing Room Cabinets",
+    "customerId": "cust_20",
+    "status": "quoted",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Dressing"
+    ],
+    "finish": "laminate",
+    "material": "White oak veneer",
+    "style": "Mid-century",
+    "budgetMin": 21000,
+    "budgetMax": 33000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 58,
+      "height": 89,
+      "depth": 12,
+      "unit": "in",
+      "linearFeet": 5,
+      "wallHeight": 89,
+      "island": false
+    },
+    "createdAt": "2026-05-04T14:31:57.900Z",
+    "updatedAt": "2026-05-23T14:31:57.900Z",
+    "quotesReceived": 3,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 63,
+    "images": [
+      {
+        "id": "rfq_1095_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1095a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1096",
+    "title": "Floating Bathroom Cabinets",
+    "customerId": "cust_04",
+    "status": "cancelled",
+    "cabinetType": "bathroom",
+    "rooms": [
+      "Floating"
+    ],
+    "finish": "laminate",
+    "material": "White oak veneer",
+    "style": "Scandinavian",
+    "budgetMin": 12000,
+    "budgetMax": 27000,
+    "timeline": "3–4 weeks",
+    "description": "Custom bathroom cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 45,
+      "height": 37,
+      "depth": 25,
+      "unit": "in",
+      "linearFeet": 4,
+      "wallHeight": 37,
+      "island": false
+    },
+    "createdAt": "2026-01-23T20:18:26.625Z",
+    "updatedAt": "2026-02-26T20:18:26.625Z",
+    "quotesReceived": 0,
+    "location": "Walnut Creek, CA",
+    "zip": "94596",
+    "distanceKm": 63,
+    "images": [
+      {
+        "id": "rfq_1096_img1",
+        "name": "bathroom-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1096a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1096_img2",
+        "name": "bathroom-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1096b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1097",
+    "title": "Utility Room Storage",
+    "customerId": "cust_07",
+    "status": "awarded",
+    "cabinetType": "laundry",
+    "rooms": [
+      "Utility"
+    ],
+    "finish": "laminate",
+    "material": "Solid walnut",
+    "style": "Coastal traditional",
+    "budgetMin": 7000,
+    "budgetMax": 21000,
+    "timeline": "5–6 weeks",
+    "description": "Custom laundry cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 76,
+      "height": 107,
+      "depth": 21,
+      "unit": "in",
+      "linearFeet": 6,
+      "wallHeight": 107,
+      "island": false
+    },
+    "createdAt": "2026-05-09T11:46:17.504Z",
+    "updatedAt": "2026-06-09T11:46:17.504Z",
+    "quotesReceived": 0,
+    "location": "Petaluma, CA",
+    "zip": "94952",
+    "distanceKm": 65,
+    "images": [
+      {
+        "id": "rfq_1097_img1",
+        "name": "laundry-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1097a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1098",
+    "title": "Floor-to-Ceiling Wardrobe #98",
+    "customerId": "cust_08",
+    "status": "draft",
+    "cabinetType": "wardrobe",
+    "rooms": [
+      "Floor-to-Ceiling"
+    ],
+    "finish": "laminate",
+    "material": "White oak veneer",
+    "style": "Contemporary flat-panel",
+    "budgetMin": 23000,
+    "budgetMax": 34000,
+    "timeline": "5–6 weeks",
+    "description": "Custom wardrobe cabinetry project. Prefer quality hardware and soft-close. Include appliance panels.",
+    "dimensions": {
+      "width": 89,
+      "height": 96,
+      "depth": 17,
+      "unit": "in",
+      "linearFeet": 7,
+      "wallHeight": 96,
+      "island": false
+    },
+    "createdAt": "2026-07-14T03:02:32.379Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "quotesReceived": 0,
+    "location": "San Francisco, CA",
+    "zip": "94110",
+    "distanceKm": 25,
+    "images": [
+      {
+        "id": "rfq_1098_img1",
+        "name": "wardrobe-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1098a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1098_img2",
+        "name": "wardrobe-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1098b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1099",
+    "title": "Galley Kitchen Refresh",
+    "customerId": "cust_07",
+    "status": "quoting",
+    "cabinetType": "kitchen",
+    "rooms": [
+      "Kitchen"
+    ],
+    "finish": "satin_paint",
+    "material": "Paint-grade MDF",
+    "style": "Scandinavian",
+    "budgetMin": 26000,
+    "budgetMax": 40000,
+    "timeline": "9–12 weeks",
+    "description": "Custom kitchen cabinetry project. Prefer quality hardware and soft-close. Grain matching requested.",
+    "dimensions": {
+      "width": 149,
+      "height": 96,
+      "depth": 27,
+      "unit": "in",
+      "linearFeet": 12,
+      "wallHeight": 96,
+      "island": false
+    },
+    "createdAt": "2026-05-31T22:52:19.251Z",
+    "updatedAt": "2026-06-18T22:52:19.251Z",
+    "quotesReceived": 3,
+    "location": "Petaluma, CA",
+    "zip": "94952",
+    "distanceKm": 26,
+    "images": [
+      {
+        "id": "rfq_1099_img1",
+        "name": "kitchen-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1099a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      }
+    ]
+  },
+  {
+    "id": "rfq_1100",
+    "title": "Home Office Built-ins",
+    "customerId": "cust_15",
+    "status": "quoted",
+    "cabinetType": "office",
+    "rooms": [
+      "Home"
+    ],
+    "finish": "matte_paint",
+    "material": "Birch plywood",
+    "style": "Scandinavian",
+    "budgetMin": 23000,
+    "budgetMax": 25000,
+    "timeline": "ASAP (rush)",
+    "description": "Custom office cabinetry project. Prefer quality hardware and soft-close. Island optional.",
+    "dimensions": {
+      "width": 65,
+      "height": 89,
+      "depth": 15,
+      "unit": "in",
+      "linearFeet": 5,
+      "wallHeight": 89,
+      "island": false
+    },
+    "createdAt": "2026-04-19T08:18:15.181Z",
+    "updatedAt": "2026-04-30T08:18:15.181Z",
+    "quotesReceived": 2,
+    "location": "Alameda, CA",
+    "zip": "94501",
+    "distanceKm": 58,
+    "images": [
+      {
+        "id": "rfq_1100_img1",
+        "name": "office-ref-1.jpg",
+        "url": "https://picsum.photos/seed/rfq_1100a/400/400",
+        "tone": "from-[#8b6340] via-[#6b4a32] to-[#4a3424]"
+      },
+      {
+        "id": "rfq_1100_img2",
+        "name": "office-ref-2.jpg",
+        "url": "https://picsum.photos/seed/rfq_1100b/400/400",
+        "tone": "from-stone-200 via-stone-100 to-stone-300"
+      }
+    ]
+  }
+]
